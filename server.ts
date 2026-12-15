@@ -9,7 +9,7 @@ import {
   type AnalyticsRules,
 } from './src/engine/analyticsEngine.ts';
 
-const PORT = 3000;
+const PORT = Number(process.env.PORT) || 3000;
 const PROJECT_DIR = path.resolve(process.cwd(), 'Student_Performance_Dashboard');
 const DEFAULT_MARKS_PATH = path.join(PROJECT_DIR, 'data', 'raw', 'student_marks.csv');
 const DEFAULT_ATTENDANCE_PATH = path.join(PROJECT_DIR, 'data', 'raw', 'student_attendance.csv');
