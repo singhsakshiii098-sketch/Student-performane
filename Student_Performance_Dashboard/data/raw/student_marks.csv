@@ -1,0 +1,490 @@
+Student_ID,Student_Name,Department,Semester,Subject_ID,Subject_Name,Internal_Marks,External_Marks,Total_Marks,Exam_Date,Result,Grade
+STU001,Kabir Verma,CSE,3,CS201,Data Structures & Algorithms,28,66,94,2025-11-10,Pass,A+
+STU001,Kabir Verma,CSE,3,CS202,Database Management Systems,29,64,93,2025-11-12,Pass,A+
+STU001,Kabir Verma,CSE,3,CS203,Python for Data Analytics,27,65,92,2025-11-15,Pass,A+
+STU001,Kabir Verma,CSE,3,CS204,Operating Systems,28,65,93,2025-11-18,Pass,A+
+STU002,Ishita Joshi,CSE,3,CS201,Data Structures & Algorithms,27,62,89,2025-11-10,Pass,A+
+STU002,Ishita Joshi,CSE,3,CS202,Database Management Systems,26,63,89,2025-11-12,Pass,A+
+STU002,Ishita Joshi,CSE,3,CS203,Python for Data Analytics,27,62,89,2025-11-15,Pass,A+
+STU002,Ishita Joshi,CSE,3,CS204,Operating Systems,26,63,89,2025-11-18,Pass,A+
+STU003,Pranav Banerjee,CSE,3,CS201,Data Structures & Algorithms,26,61,87,2025-11-10,Pass,A+
+STU003,Pranav Banerjee,CSE,3,CS202,Database Management Systems,26,61,87,2025-11-12,Pass,A+
+STU003,Pranav Banerjee,CSE,3,CS203,Python for Data Analytics,26,61,87,2025-11-15,Pass,A+
+STU003,Pranav Banerjee,CSE,3,CS204,Operating Systems,26,61,87,2025-11-18,Pass,A+
+STU004,Riya Sinha,CSE,3,CS201,Data Structures & Algorithms,26,58,84,2025-11-10,Pass,A+
+STU004,Riya Sinha,CSE,3,CS202,Database Management Systems,26,59,85,2025-11-12,Pass,A+
+STU004,Riya Sinha,CSE,3,CS203,Python for Data Analytics,25,59,84,2025-11-15,Pass,A+
+STU004,Riya Sinha,CSE,3,CS204,Operating Systems,26,59,85,2025-11-18,Pass,A+
+STU005,Riya Agarwal,CSE,3,CS201,Data Structures & Algorithms,25,57,82,2025-11-10,Pass,A+
+STU005,Riya Agarwal,CSE,3,CS202,Database Management Systems,25,57,82,2025-11-12,Pass,A+
+STU005,Riya Agarwal,CSE,3,CS203,Python for Data Analytics,25,57,82,2025-11-15,Pass,A+
+STU005,Riya Agarwal,CSE,3,CS204,Operating Systems,25,57,82,2025-11-18,Pass,A+
+STU006,Kavya Iyer,CSE,3,CS201,Data Structures & Algorithms,19,48,67,2025-11-10,Pass,B
+STU006,Kavya Iyer,CSE,3,CS202,Database Management Systems,20,40,60,2025-11-12,Pass,B
+STU006,Kavya Iyer,CSE,3,CS203,Python for Data Analytics,25,51,76,2025-11-15,Pass,A
+STU006,Kavya Iyer,CSE,3,CS204,Operating Systems,17,33,50,2025-11-18,Pass,C
+STU007,Diya Pandey,CSE,3,CS201,Data Structures & Algorithms,21,48,69,2025-11-10,Pass,B
+STU007,Diya Pandey,CSE,3,CS202,Database Management Systems,20,48,68,2025-11-12,Pass,B
+STU007,Diya Pandey,CSE,3,CS203,Python for Data Analytics,19,52,71,2025-11-15,Pass,A
+STU007,Diya Pandey,CSE,3,CS204,Operating Systems,22,47,69,2025-11-18,Pass,B
+STU008,Ritika Deshmukh,CSE,3,CS201,Data Structures & Algorithms,22,52,74,2025-11-10,Pass,A
+STU008,Ritika Deshmukh,CSE,3,CS202,Database Management Systems,23,57,80,2025-11-12,Pass,A+
+STU008,Ritika Deshmukh,CSE,3,CS203,Python for Data Analytics,24,56,80,2025-11-15,Pass,A+
+STU008,Ritika Deshmukh,CSE,3,CS204,Operating Systems,27,45,72,2025-11-18,Pass,A
+STU009,Bhavna Deshmukh,CSE,3,CS201,Data Structures & Algorithms,24,57,81,2025-11-10,Pass,A+
+STU009,Bhavna Deshmukh,CSE,3,CS202,Database Management Systems,25,53,78,2025-11-12,Pass,A
+STU009,Bhavna Deshmukh,CSE,3,CS203,Python for Data Analytics,23,58,81,2025-11-15,Pass,A+
+STU009,Bhavna Deshmukh,CSE,3,CS204,Operating Systems,24,51,75,2025-11-18,Pass,A
+STU010,Nikhil Tiwari,CSE,3,CS201,Data Structures & Algorithms,21,59,80,2025-11-10,Pass,A+
+STU010,Nikhil Tiwari,CSE,3,CS202,Database Management Systems,22,60,82,2025-11-12,Pass,A+
+STU010,Nikhil Tiwari,CSE,3,CS203,Python for Data Analytics,22,56,78,2025-11-15,Pass,A
+STU010,Nikhil Tiwari,CSE,3,CS204,Operating Systems,21,51,72,2025-11-18,Pass,A
+STU011,Ishita Bansal,CSE,3,CS201,Data Structures & Algorithms,23,50,73,2025-11-10,Pass,A
+STU011,Ishita Bansal,CSE,3,CS202,Database Management Systems,27,50,77,2025-11-12,Pass,A
+STU011,Ishita Bansal,CSE,3,CS203,Python for Data Analytics,20,55,75,2025-11-15,Pass,A
+STU011,Ishita Bansal,CSE,3,CS204,Operating Systems,20,54,74,2025-11-18,Pass,A
+STU012,Kabir Saxena,CSE,3,CS201,Data Structures & Algorithms,23,54,77,2025-11-10,Pass,A
+STU012,Kabir Saxena,CSE,3,CS202,Database Management Systems,,,,2025-11-12,Absent,AB
+STU012,Kabir Saxena,CSE,3,CS203,Python for Data Analytics,25,52,77,2025-11-15,Pass,A
+STU012,Kabir Saxena,CSE,3,CS204,Operating Systems,21,56,77,2025-11-18,Pass,A
+STU013,Diya Gupta,CSE,3,CS201,Data Structures & Algorithms,22,47,69,2025-11-10,Pass,B
+STU013,Diya Gupta,CSE,3,CS202,Database Management Systems,24,51,75,2025-11-12,Pass,A
+STU013,Diya Gupta,CSE,3,CS203,Python for Data Analytics,20,48,68,2025-11-15,Pass,B
+STU013,Diya Gupta,CSE,3,CS204,Operating Systems,15,47,62,2025-11-18,Pass,B
+STU014,Diya Sinha,CSE,3,CS201,Data Structures & Algorithms,17,49,66,2025-11-10,Pass,B
+STU014,Diya Sinha,CSE,3,CS202,Database Management Systems,22,43,65,2025-11-12,Pass,B
+STU014,Diya Sinha,CSE,3,CS203,Python for Data Analytics,24,49,73,2025-11-15,Pass,A
+STU014,Diya Sinha,CSE,3,CS204,Operating Systems,16,43,59,2025-11-18,Pass,C
+STU015,Riya Gupta,CSE,3,CS201,Data Structures & Algorithms,12,28,40,2025-11-10,Pass,D
+STU015,Riya Gupta,CSE,3,CS202,Database Management Systems,11,28,39,2025-11-12,Fail,F
+STU015,Riya Gupta,CSE,3,CS203,Python for Data Analytics,15,35,50,2025-11-15,Pass,C
+STU015,Riya Gupta,CSE,3,CS204,Operating Systems,20,40,60,2025-11-18,Pass,B
+STU016,Dev Nair,CSE,4,CS201,Data Structures & Algorithms,20,43,63,2025-11-10,Pass,B
+STU016,Dev Nair,CSE,4,CS202,Database Management Systems,21,52,73,2025-11-12,Pass,A
+STU016,Dev Nair,CSE,4,CS203,Python for Data Analytics,26,47,73,2025-11-15,Pass,A
+STU016,Dev Nair,CSE,4,CS204,Operating Systems,18,46,64,2025-11-18,Pass,B
+STU017,Reyansh Mishra,CSE,4,CS201,Data Structures & Algorithms,28,55,83,2025-11-10,Pass,A+
+STU017,Reyansh Mishra,CSE,4,CS202,Database Management Systems,26,49,75,2025-11-12,Pass,A
+STU017,Reyansh Mishra,CSE,4,CS203,Python for Data Analytics,23,51,74,2025-11-15,Pass,A
+STU017,Reyansh Mishra,CSE,4,CS204,Operating Systems,24,49,73,2025-11-18,Pass,A
+STU018,Gaurav Rastogi,CSE,4,CS201,Data Structures & Algorithms,,57,,2025-11-10,,
+STU018,Gaurav Rastogi,CSE,4,CS202,Database Management Systems,23,58,81,2025-11-12,Pass,A+
+STU018,Gaurav Rastogi,CSE,4,CS203,Python for Data Analytics,24,59,83,2025-11-15,Pass,A+
+STU018,Gaurav Rastogi,CSE,4,CS204,Operating Systems,23,56,79,2025-11-18,Pass,A
+STU019,Rohan Sharma,CSE,4,CS201,Data Structures & Algorithms,19,44,63,2025-11-10,Pass,B
+STU019,Rohan Sharma,CSE,4,CS202,Database Management Systems,16,43,59,2025-11-12,Pass,C
+STU019,Rohan Sharma,CSE,4,CS203,Python for Data Analytics,20,47,67,2025-11-15,Pass,B
+STU019,Rohan Sharma,CSE,4,CS204,Operating Systems,19,37,56,2025-11-18,Pass,C
+STU020,Riya Reddy,CSE,4,CS201,Data Structures & Algorithms,25,49,74,2025-11-10,Pass,A
+STU020,Riya Reddy,CSE,4,CS202,Database Management Systems,27,55,82,2025-11-12,Pass,A+
+STU020,Riya Reddy,CSE,4,CS203,Python for Data Analytics,20,50,70,2025-11-15,Pass,A
+STU020,Riya Reddy,CSE,4,CS204,Operating Systems,23,43,66,2025-11-18,Pass,B
+STU021,Siddharth Kulkarni,CSE,4,CS201,Data Structures & Algorithms,23,52,75,2025-11-10,Pass,A
+STU021,Siddharth Kulkarni,CSE,4,CS202,Database Management Systems,24,52,76,2025-11-12,Pass,A
+STU021,Siddharth Kulkarni,CSE,4,CS203,Python for Data Analytics,23,52,75,2025-11-15,Pass,A
+STU021,Siddharth Kulkarni,CSE,4,CS204,Operating Systems,24,52,76,2025-11-18,Pass,A
+STU022,Riya Kapoor,CSE,4,CS201,Data Structures & Algorithms,26,57,83,2025-11-10,Pass,A+
+STU022,Riya Kapoor,CSE,4,CS202,Database Management Systems,22,59,81,2025-11-12,Pass,A+
+STU022,Riya Kapoor,CSE,4,CS203,Python for Data Analytics,35,57,92,2025-11-15,Pass,A
+STU022,Riya Kapoor,CSE,4,CS204,Operating Systems,26,55,81,2025-11-18,Pass,A+
+STU023,Abhishek Malhotra,CSE,4,CS201,Data Structures & Algorithms,17,33,50,2025-11-10,Pass,C
+STU023,Abhishek Malhotra,CSE,4,CS202,Database Management Systems,15,33,48,2025-11-12,Pass,D
+STU023,Abhishek Malhotra,CSE,4,CS203,Python for Data Analytics,16,41,57,2025-11-15,Pass,C
+STU023,Abhishek Malhotra,CSE,4,CS204,Operating Systems,17,41,58,2025-11-18,Pass,C
+STU024,Pooja Banerjee,CSE,4,CS201,Data Structures & Algorithms,19,43,62,2025-11-10,Pass,B
+STU024,Pooja Banerjee,CSE,4,CS202,Database Management Systems,20,46,66,2025-11-12,Pass,B
+STU024,Pooja Banerjee,CSE,4,CS203,Python for Data Analytics,21,50,71,2025-11-15,Pass,A
+STU024,Pooja Banerjee,CSE,4,CS204,Operating Systems,,,,2025-11-18,Absent,AB
+STU025,Sakshi Bansal,CSE,4,CS201,Data Structures & Algorithms,25,57,82,2025-11-10,Pass,A+
+STU025,Sakshi Bansal,CSE,4,CS202,Database Management Systems,24,56,80,2025-11-12,Pass,A+
+STU025,Sakshi Bansal,CSE,4,CS203,Python for Data Analytics,22,53,75,2025-11-15,Pass,A
+STU025,Sakshi Bansal,CSE,4,CS204,Operating Systems,24,54,78,2025-11-18,Pass,A
+STU026,Vihaan Chatterjee,CSE,4,CS201,Data Structures & Algorithms,21,50,71,2025-11-10,Pass,A
+STU026,Vihaan Chatterjee,CSE,4,CS202,Database Management Systems,21,52,73,2025-11-12,Pass,A
+STU026,Vihaan Chatterjee,CSE,4,CS203,Python for Data Analytics,23,45,68,2025-11-15,Pass,B
+STU026,Vihaan Chatterjee,CSE,4,CS204,Operating Systems,22,51,73,2025-11-18,Pass,A
+STU027,Aditi Patel,CSE,4,CS201,Data Structures & Algorithms,23,51,74,2025-11-10,Pass,A
+STU027,Aditi Patel,CSE,4,CS202,Database Management Systems,21,63,84,2025-11-12,Pass,A+
+STU027,Aditi Patel,CSE,4,CS203,Python for Data Analytics,22,55,77,2025-11-15,Pass,A
+STU027,Aditi Patel,CSE,4,CS204,Operating Systems,23,56,79,2025-11-18,Pass,A
+STU028,Neha Goel,CSE,4,CS201,Data Structures & Algorithms,22,55,77,2025-11-10,Pass,A
+STU028,Neha Goel,CSE,4,CS202,Database Management Systems,24,51,75,2025-11-12,Pass,A
+STU028,Neha Goel,CSE,4,CS203,Python for Data Analytics,23,59,82,2025-11-15,Pass,A+
+STU028,Neha Goel,CSE,4,CS204,Operating Systems,24,58,82,2025-11-18,Pass,A+
+STU029,Arjun Chatterjee,CSE,4,CS201,Data Structures & Algorithms,18,37,55,2025-11-10,Pass,C
+STU029,Arjun Chatterjee,CSE,4,CS202,Database Management Systems,19,46,65,2025-11-12,Pass,B
+STU029,Arjun Chatterjee,CSE,4,CS203,Python for Data Analytics,15,37,52,2025-11-15,Pass,C
+STU029,Arjun Chatterjee,CSE,4,CS204,Operating Systems,22,40,62,2025-11-18,Pass,B
+STU030,Sakshi Trivedi,CSE,4,CS201,Data Structures & Algorithms,27,51,78,2025-11-10,Pass,A
+STU030,Sakshi Trivedi,CSE,4,CS202,Database Management Systems,28,53,81,2025-11-12,Pass,A+
+STU030,Sakshi Trivedi,CSE,4,CS203,Python for Data Analytics,23,58,81,2025-11-15,Pass,A+
+STU030,Sakshi Trivedi,CSE,4,CS204,Operating Systems,22,52,74,2025-11-18,Pass,A
+STU031,Simran Joshi,IT,3,IT201,Web Engineering & APIs,29,65,94,2025-11-10,Pass,A+
+STU031,Simran Joshi,IT,3,IT202,Software Engineering,28,65,93,2025-11-12,Pass,A+
+STU031,Simran Joshi,IT,3,IT203,Data Warehousing & BI,28,64,92,2025-11-15,Pass,A+
+STU031,Simran Joshi,IT,3,IT204,Computer Networks,27,66,93,2025-11-18,Pass,A+
+STU032,Meera Gupta,IT,3,IT201,Web Engineering & APIs,26,58,84,2025-11-10,Pass,A+
+STU032,Meera Gupta,IT,3,IT202,Software Engineering,25,59,84,2025-11-12,Pass,A+
+STU032,Meera Gupta,IT,3,IT203,Data Warehousing & BI,26,58,84,2025-11-15,Pass,A+
+STU032,Meera Gupta,IT,3,IT204,Computer Networks,25,59,84,2025-11-18,Pass,A+
+STU033,Pooja Chatterjee,IT,3,IT201,Web Engineering & APIs,22,54,76,2025-11-10,Pass,A
+STU033,Pooja Chatterjee,IT,3,IT202,Software Engineering,22,42,64,2025-11-12,Pass,B
+STU033,Pooja Chatterjee,IT,3,IT203,Data Warehousing & BI,23,54,77,2025-11-15,Pass,A
+STU033,Pooja Chatterjee,IT,3,IT204,Computer Networks,19,49,68,2025-11-18,Pass,B
+STU034,Meera Agarwal,IT,3,IT201,Web Engineering & APIs,21,56,77,2025-11-10,Pass,A
+STU034,Meera Agarwal,IT,3,IT202,Software Engineering,23,58,81,2025-11-12,Pass,A+
+STU034,Meera Agarwal,IT,3,IT203,Data Warehousing & BI,27,52,79,2025-11-15,Pass,A
+STU034,Meera Agarwal,IT,3,IT204,Computer Networks,22,61,83,2025-11-18,Pass,A+
+STU035,Bhavna Goel,IT,3,IT201,Web Engineering & APIs,23,57,80,2025-11-10,Pass,A+
+STU035,Bhavna Goel,IT,3,IT202,Software Engineering,22,56,78,2025-11-12,Pass,A
+STU035,Bhavna Goel,IT,3,IT203,Data Warehousing & BI,24,52,76,2025-11-15,Pass,A
+STU035,Bhavna Goel,IT,3,IT204,Computer Networks,21,60,81,2025-11-18,Pass,A+
+STU036,Akanksha Banerjee,IT,3,IT201,Web Engineering & APIs,24,42,66,2025-11-10,Pass,B
+STU036,Akanksha Banerjee,IT,3,IT202,Software Engineering,14,28,42,2025-11-12,Pass,D
+STU036,Akanksha Banerjee,IT,3,IT203,Data Warehousing & BI,18,38,56,2025-11-15,Pass,C
+STU036,Akanksha Banerjee,IT,3,IT204,Computer Networks,17,45,62,2025-11-18,Pass,B
+STU037,Tanvi Sinha,IT,3,IT201,Web Engineering & APIs,19,47,66,2025-11-10,Pass,B
+STU037,Tanvi Sinha,IT,3,IT202,Software Engineering,10,32,42,2025-11-12,Pass,D
+STU037,Tanvi Sinha,IT,3,IT203,Data Warehousing & BI,18,43,61,2025-11-15,Pass,B
+STU037,Tanvi Sinha,IT,3,IT204,Computer Networks,17,36,53,2025-11-18,Pass,C
+STU038,Varun Mehta,IT,3,IT201,Web Engineering & APIs,10,27,37,2025-11-10,Fail,F
+STU038,Varun Mehta,IT,3,IT202,Software Engineering,9,17,26,2025-11-12,Fail,F
+STU038,Varun Mehta,IT,3,IT203,Data Warehousing & BI,5,10,15,2025-11-15,Fail,F
+STU038,Varun Mehta,IT,3,IT204,Computer Networks,12,24,36,2025-11-18,Fail,F
+STU039,Arjun Srivastava,IT,3,IT201,Web Engineering & APIs,19,35,54,2025-11-10,Pass,C
+STU039,Arjun Srivastava,IT,3,IT202,Software Engineering,16,44,60,2025-11-12,Pass,B
+STU039,Arjun Srivastava,IT,3,IT203,Data Warehousing & BI,,,,2025-11-15,Absent,AB
+STU039,Arjun Srivastava,IT,3,IT204,Computer Networks,23,48,71,2025-11-18,Pass,A
+STU040,Vihaan Nair,IT,3,IT201,Web Engineering & APIs,23,47,70,2025-11-10,Pass,A
+STU040,Vihaan Nair,IT,3,IT202,Software Engineering,24,55,79,2025-11-12,Pass,A
+STU040,Vihaan Nair,IT,3,IT203,Data Warehousing & BI,18,58,76,2025-11-15,Pass,A
+STU040,Vihaan Nair,IT,3,IT204,Computer Networks,25,56,81,2025-11-18,Pass,A+
+STU041,Diya Agarwal,IT,3,IT201,Web Engineering & APIs,26,56,82,2025-11-10,Pass,A+
+STU041,Diya Agarwal,IT,3,IT202,Software Engineering,21,49,70,2025-11-12,Pass,A
+STU041,Diya Agarwal,IT,3,IT203,Data Warehousing & BI,23,57,80,2025-11-15,Pass,A+
+STU041,Diya Agarwal,IT,3,IT204,Computer Networks,20,49,69,2025-11-18,Pass,B
+STU042,Sakshi Saxena,IT,3,IT201,Web Engineering & APIs,28,49,77,2025-11-10,Pass,A
+STU042,Sakshi Saxena,IT,3,IT202,Software Engineering,22,51,73,2025-11-12,Pass,A
+STU042,Sakshi Saxena,IT,3,IT203,Data Warehousing & BI,20,58,78,2025-11-15,Pass,A
+STU042,Sakshi Saxena,IT,3,IT204,Computer Networks,18,38,56,2025-11-18,Pass,C
+STU043,Kunal Kulkarni,IT,3,IT201,Web Engineering & APIs,22,53,75,2025-11-10,Pass,A
+STU043,Kunal Kulkarni,IT,3,IT202,Software Engineering,27,54,81,2025-11-12,Pass,A+
+STU043,Kunal Kulkarni,IT,3,IT203,Data Warehousing & BI,25,57,82,2025-11-15,Pass,A+
+STU043,Kunal Kulkarni,IT,3,IT204,Computer Networks,25,56,81,2025-11-18,Pass,A+
+STU044,Sanya Goel,IT,3,IT201,Web Engineering & APIs,25,56,81,2025-11-10,Pass,A+
+STU044,Sanya Goel,IT,3,IT202,Software Engineering,21,,,2025-11-12,,
+STU044,Sanya Goel,IT,3,IT203,Data Warehousing & BI,18,44,62,2025-11-15,Pass,B
+STU044,Sanya Goel,IT,3,IT204,Computer Networks,24,57,81,2025-11-18,Pass,A+
+STU045,Aditya Banerjee,IT,3,IT201,Web Engineering & APIs,21,57,78,2025-11-10,Pass,A
+STU045,Aditya Banerjee,IT,3,IT202,Software Engineering,23,54,77,2025-11-12,Pass,A
+STU045,Aditya Banerjee,IT,3,IT203,Data Warehousing & BI,27,55,82,2025-11-15,Pass,A+
+STU045,Aditya Banerjee,IT,3,IT204,Computer Networks,23,52,75,2025-11-18,Pass,A
+STU046,Nikhil Banerjee,IT,4,IT201,Web Engineering & APIs,24,58,82,2025-11-10,Pass,A+
+STU046,Nikhil Banerjee,IT,4,IT202,Software Engineering,22,52,74,2025-11-12,Pass,A
+STU046,Nikhil Banerjee,IT,4,IT203,Data Warehousing & BI,22,53,75,2025-11-15,Pass,A
+STU046,Nikhil Banerjee,IT,4,IT204,Computer Networks,25,51,76,2025-11-18,Pass,A
+STU047,Ishita Trivedi,IT,4,IT201,Web Engineering & APIs,23,50,73,2025-11-10,Pass,A
+STU047,Ishita Trivedi,IT,4,IT202,Software Engineering,26,55,81,2025-11-12,Pass,A+
+STU047,Ishita Trivedi,IT,4,IT203,Data Warehousing & BI,22,47,69,2025-11-15,Pass,B
+STU047,Ishita Trivedi,IT,4,IT204,Computer Networks,20,47,67,2025-11-18,Pass,B
+STU048,Gaurav Malhotra,IT,4,IT201,Web Engineering & APIs,20,56,76,2025-11-10,Pass,A
+STU048,Gaurav Malhotra,IT,4,IT202,Software Engineering,26,56,82,2025-11-12,Pass,A+
+STU048,Gaurav Malhotra,IT,4,IT203,Data Warehousing & BI,24,58,82,2025-11-15,Pass,A+
+STU048,Gaurav Malhotra,IT,4,IT204,Computer Networks,22,52,74,2025-11-18,Pass,A
+STU049,Diya Reddy,IT,4,IT201,Web Engineering & APIs,22,50,72,2025-11-10,Pass,A
+STU049,Diya Reddy,IT,4,IT202,Software Engineering,20,51,71,2025-11-12,Pass,A
+STU049,Diya Reddy,IT,4,IT203,Data Warehousing & BI,26,51,77,2025-11-15,Pass,A
+STU049,Diya Reddy,IT,4,IT204,Computer Networks,21,56,77,2025-11-18,Pass,A
+STU050,Swati Verma,IT,4,IT201,Web Engineering & APIs,20,61,81,2025-11-10,Pass,A+
+STU050,Swati Verma,IT,4,IT202,Software Engineering,27,54,81,2025-11-12,Pass,A+
+STU050,Swati Verma,IT,4,IT203,Data Warehousing & BI,24,51,75,2025-11-15,Pass,A
+STU050,Swati Verma,IT,4,IT204,Computer Networks,22,51,73,2025-11-18,Pass,A
+STU051,Nandini Rao,IT,4,IT201,Web Engineering & APIs,,,,2025-11-10,Absent,AB
+STU051,Nandini Rao,IT,4,IT202,Software Engineering,28,50,78,2025-11-12,Pass,A
+STU051,Nandini Rao,IT,4,IT203,Data Warehousing & BI,22,52,74,2025-11-15,Pass,A
+STU051,Nandini Rao,IT,4,IT204,Computer Networks,22,60,82,2025-11-18,Pass,A+
+STU052,Sakshi Chatterjee,IT,4,IT201,Web Engineering & APIs,24,53,77,2025-11-10,Pass,A
+STU052,Sakshi Chatterjee,IT,4,IT202,Software Engineering,24,53,77,2025-11-12,Pass,A
+STU052,Sakshi Chatterjee,IT,4,IT203,Data Warehousing & BI,27,49,76,2025-11-15,Pass,A
+STU052,Sakshi Chatterjee,IT,4,IT204,Computer Networks,19,55,74,2025-11-18,Pass,A
+STU053,Manav Verma,IT,4,IT201,Web Engineering & APIs,17,40,57,2025-11-10,Pass,C
+STU053,Manav Verma,IT,4,IT202,Software Engineering,17,39,56,2025-11-12,Pass,C
+STU053,Manav Verma,IT,4,IT203,Data Warehousing & BI,20,53,73,2025-11-15,Pass,A
+STU053,Manav Verma,IT,4,IT204,Computer Networks,23,50,73,2025-11-18,Pass,A
+STU054,Kabir Pandey,IT,4,IT201,Web Engineering & APIs,24,59,83,2025-11-10,Pass,A+
+STU054,Kabir Pandey,IT,4,IT202,Software Engineering,19,56,75,2025-11-12,Pass,A
+STU054,Kabir Pandey,IT,4,IT203,Data Warehousing & BI,24,53,77,2025-11-15,Pass,A
+STU054,Kabir Pandey,IT,4,IT204,Computer Networks,24,45,69,2025-11-18,Pass,B
+STU055,Sanya Iyer,IT,4,IT201,Web Engineering & APIs,26,51,77,2025-11-10,Pass,A
+STU055,Sanya Iyer,IT,4,IT202,Software Engineering,21,56,77,2025-11-12,Pass,A
+STU055,Sanya Iyer,IT,4,IT203,Data Warehousing & BI,22,59,81,2025-11-15,Pass,A+
+STU055,Sanya Iyer,IT,4,IT204,Computer Networks,27,78,105,2025-11-18,Pass,A
+STU056,Priya Mehta,IT,4,IT201,Web Engineering & APIs,22,55,77,2025-11-10,Pass,A
+STU056,Priya Mehta,IT,4,IT202,Software Engineering,23,57,80,2025-11-12,Pass,A+
+STU056,Priya Mehta,IT,4,IT203,Data Warehousing & BI,21,46,67,2025-11-15,Pass,B
+STU056,Priya Mehta,IT,4,IT204,Computer Networks,21,51,72,2025-11-18,Pass,A
+STU057,Tushar Trivedi,IT,4,IT201,Web Engineering & APIs,26,57,83,2025-11-10,Pass,A+
+STU057,Tushar Trivedi,IT,4,IT202,Software Engineering,24,58,82,2025-11-12,Pass,A+
+STU057,Tushar Trivedi,IT,4,IT203,Data Warehousing & BI,24,52,76,2025-11-15,Pass,A
+STU057,Tushar Trivedi,IT,4,IT204,Computer Networks,21,56,77,2025-11-18,Pass,A
+STU058,Sakshi Srivastava,IT,4,IT201,Web Engineering & APIs,25,52,77,2025-11-10,Pass,A
+STU058,Sakshi Srivastava,IT,4,IT202,Software Engineering,27,56,83,2025-11-12,Pass,A+
+STU058,Sakshi Srivastava,IT,4,IT203,Data Warehousing & BI,26,56,82,2025-11-15,Pass,A+
+STU058,Sakshi Srivastava,IT,4,IT204,Computer Networks,24,51,75,2025-11-18,Pass,A
+STU059,Kunal Iyer,IT,4,IT201,Web Engineering & APIs,24,55,79,2025-11-10,Pass,A
+STU059,Kunal Iyer,IT,4,IT202,Software Engineering,19,50,69,2025-11-12,Pass,B
+STU059,Kunal Iyer,IT,4,IT203,Data Warehousing & BI,23,51,74,2025-11-15,Pass,A
+STU059,Kunal Iyer,IT,4,IT204,Computer Networks,18,38,56,2025-11-18,Pass,C
+STU060,Dev Tiwari,IT,4,IT201,Web Engineering & APIs,21,60,81,2025-11-10,Pass,A+
+STU060,Dev Tiwari,IT,4,IT202,Software Engineering,27,50,77,2025-11-12,Pass,A
+STU060,Dev Tiwari,IT,4,IT203,Data Warehousing & BI,22,58,80,2025-11-15,Pass,A+
+STU060,Dev Tiwari,IT,4,IT204,Computer Networks,23,58,81,2025-11-18,Pass,A+
+STU061,Bhavna Verma,ECE,3,EC201,Digital Electronics,28,61,89,2025-11-11,Pass,A+
+STU061,Bhavna Verma,ECE,3,EC202,Signals & Systems,27,62,89,2025-11-13,Pass,A+
+STU061,Bhavna Verma,ECE,3,EC203,Microprocessors & Interfacing,26,63,89,2025-11-16,Pass,A+
+STU061,Bhavna Verma,ECE,3,EC204,Communication Systems,27,62,89,2025-11-19,Pass,A+
+STU062,Siddharth Rastogi,ECE,3,EC201,Digital Electronics,25,58,83,2025-11-11,Pass,A+
+STU062,Siddharth Rastogi,ECE,3,EC202,Signals & Systems,26,57,83,2025-11-13,Pass,A+
+STU062,Siddharth Rastogi,ECE,3,EC203,Microprocessors & Interfacing,25,58,83,2025-11-16,Pass,A+
+STU062,Siddharth Rastogi,ECE,3,EC204,Communication Systems,25,58,83,2025-11-19,Pass,A+
+STU063,Kabir Tiwari,ECE,3,EC201,Digital Electronics,26,53,79,2025-11-11,Pass,A
+STU063,Kabir Tiwari,ECE,3,EC202,Signals & Systems,26,53,79,2025-11-13,Pass,A
+STU063,Kabir Tiwari,ECE,3,EC203,Microprocessors & Interfacing,25,56,81,2025-11-16,Pass,A+
+STU063,Kabir Tiwari,ECE,3,EC204,Communication Systems,26,51,77,2025-11-19,Pass,A
+STU064,Neha Bansal,ECE,3,EC201,Digital Electronics,22,53,75,2025-11-11,Pass,A
+STU064,Neha Bansal,ECE,3,EC202,Signals & Systems,18,34,52,2025-11-13,Pass,C
+STU064,Neha Bansal,ECE,3,EC203,Microprocessors & Interfacing,13,36,49,2025-11-16,Pass,D
+STU064,Neha Bansal,ECE,3,EC204,Communication Systems,21,46,67,2025-11-19,Pass,B
+STU065,Priya Srivastava,ECE,3,EC201,Digital Electronics,24,55,79,2025-11-11,Pass,A
+STU065,Priya Srivastava,ECE,3,EC202,Signals & Systems,24,53,77,2025-11-13,Pass,A
+STU065,Priya Srivastava,ECE,3,EC203,Microprocessors & Interfacing,24,54,78,2025-11-16,Pass,A
+STU065,Priya Srivastava,ECE,3,EC204,Communication Systems,26,56,82,2025-11-19,Pass,A+
+STU066,Dev Bhatia,ECE,3,EC201,Digital Electronics,24,56,80,2025-11-11,Pass,A+
+STU066,Dev Bhatia,ECE,3,EC202,Signals & Systems,23,53,76,2025-11-13,Pass,A
+STU066,Dev Bhatia,ECE,3,EC203,Microprocessors & Interfacing,18,48,66,2025-11-16,Pass,B
+STU066,Dev Bhatia,ECE,3,EC204,Communication Systems,25,56,81,2025-11-19,Pass,A+
+STU067,Diya Mehta,ECE,3,EC201,Digital Electronics,26,50,76,2025-11-11,Pass,A
+STU067,Diya Mehta,ECE,3,EC202,Signals & Systems,,,,2025-11-13,Absent,AB
+STU067,Diya Mehta,ECE,3,EC203,Microprocessors & Interfacing,25,55,80,2025-11-16,Pass,A+
+STU067,Diya Mehta,ECE,3,EC204,Communication Systems,19,56,75,2025-11-19,Pass,A
+STU068,Pooja Kapoor,ECE,3,EC201,Digital Electronics,21,57,78,2025-11-11,Pass,A
+STU068,Pooja Kapoor,ECE,3,EC202,Signals & Systems,17,44,61,2025-11-13,Pass,B
+STU068,Pooja Kapoor,ECE,3,EC203,Microprocessors & Interfacing,19,56,75,2025-11-16,Pass,A
+STU068,Pooja Kapoor,ECE,3,EC204,Communication Systems,22,52,74,2025-11-19,Pass,A
+STU069,Shreya Joshi,ECE,3,EC201,Digital Electronics,21,47,68,2025-11-11,Pass,B
+STU069,Shreya Joshi,ECE,3,EC202,Signals & Systems,25,56,81,2025-11-13,Pass,A+
+STU069,Shreya Joshi,ECE,3,EC203,Microprocessors & Interfacing,19,44,63,2025-11-16,Pass,B
+STU069,Shreya Joshi,ECE,3,EC204,Communication Systems,24,50,74,2025-11-19,Pass,A
+STU070,Varun Bhatia,ECE,3,EC201,Digital Electronics,29,52,81,2025-11-11,Pass,A+
+STU070,Varun Bhatia,ECE,3,EC202,Signals & Systems,26,55,81,2025-11-13,Pass,A+
+STU070,Varun Bhatia,ECE,3,EC203,Microprocessors & Interfacing,21,58,79,2025-11-16,Pass,A
+STU070,Varun Bhatia,ECE,3,EC204,Communication Systems,24,57,81,2025-11-19,Pass,A+
+STU071,Kabir Agarwal,ECE,3,EC201,Digital Electronics,19,40,59,2025-11-11,Pass,C
+STU071,Kabir Agarwal,ECE,3,EC202,Signals & Systems,18,48,66,2025-11-13,Pass,B
+STU071,Kabir Agarwal,ECE,3,EC203,Microprocessors & Interfacing,,49,,2025-11-16,,
+STU071,Kabir Agarwal,ECE,3,EC204,Communication Systems,16,38,54,2025-11-19,Pass,C
+STU072,Nikhil Srivastava,ECE,3,EC201,Digital Electronics,16,45,61,2025-11-11,Pass,B
+STU072,Nikhil Srivastava,ECE,3,EC202,Signals & Systems,12,23,35,2025-11-13,Fail,F
+STU072,Nikhil Srivastava,ECE,3,EC203,Microprocessors & Interfacing,16,46,62,2025-11-16,Pass,B
+STU072,Nikhil Srivastava,ECE,3,EC204,Communication Systems,17,35,52,2025-11-19,Pass,C
+STU073,Nandini Sharma,ECE,3,EC201,Digital Electronics,18,39,57,2025-11-11,Pass,C
+STU073,Nandini Sharma,ECE,3,EC202,Signals & Systems,22,49,71,2025-11-13,Pass,A
+STU073,Nandini Sharma,ECE,3,EC203,Microprocessors & Interfacing,19,47,66,2025-11-16,Pass,B
+STU073,Nandini Sharma,ECE,3,EC204,Communication Systems,17,46,63,2025-11-19,Pass,B
+STU074,Akanksha Kulkarni,ECE,3,EC201,Digital Electronics,14,31,45,2025-11-11,Pass,D
+STU074,Akanksha Kulkarni,ECE,3,EC202,Signals & Systems,12,31,43,2025-11-13,Pass,D
+STU074,Akanksha Kulkarni,ECE,3,EC203,Microprocessors & Interfacing,20,47,67,2025-11-16,Pass,B
+STU074,Akanksha Kulkarni,ECE,3,EC204,Communication Systems,14,37,51,2025-11-19,Pass,C
+STU075,Sakshi Pandey,ECE,3,EC201,Digital Electronics,27,56,83,2025-11-11,Pass,A+
+STU075,Sakshi Pandey,ECE,3,EC202,Signals & Systems,22,54,76,2025-11-13,Pass,A
+STU075,Sakshi Pandey,ECE,3,EC203,Microprocessors & Interfacing,23,54,77,2025-11-16,Pass,A
+STU075,Sakshi Pandey,ECE,3,EC204,Communication Systems,27,56,83,2025-11-19,Pass,A+
+STU076,Gaurav Rao,ECE,4,EC201,Digital Electronics,24,53,77,2025-11-11,Pass,A
+STU076,Gaurav Rao,ECE,4,EC202,Signals & Systems,24,55,79,2025-11-13,Pass,A
+STU076,Gaurav Rao,ECE,4,EC203,Microprocessors & Interfacing,21,43,64,2025-11-16,Pass,B
+STU076,Gaurav Rao,ECE,4,EC204,Communication Systems,22,48,70,2025-11-19,Pass,A
+STU077,Yash Kapoor,ECE,4,EC201,Digital Electronics,19,34,53,2025-11-11,Pass,C
+STU077,Yash Kapoor,ECE,4,EC202,Signals & Systems,23,44,67,2025-11-13,Pass,B
+STU077,Yash Kapoor,ECE,4,EC203,Microprocessors & Interfacing,17,49,66,2025-11-16,Pass,B
+STU077,Yash Kapoor,ECE,4,EC204,Communication Systems,18,38,56,2025-11-19,Pass,C
+STU078,Ananya Sinha,ECE,4,EC201,Digital Electronics,23,45,68,2025-11-11,Pass,B
+STU078,Ananya Sinha,ECE,4,EC202,Signals & Systems,22,46,68,2025-11-13,Pass,B
+STU078,Ananya Sinha,ECE,4,EC203,Microprocessors & Interfacing,18,49,67,2025-11-16,Pass,B
+STU078,Ananya Sinha,ECE,4,EC204,Communication Systems,,,,2025-11-19,Absent,AB
+STU079,Abhishek Bhatia,ECE,4,EC201,Digital Electronics,27,50,77,2025-11-11,Pass,A
+STU079,Abhishek Bhatia,ECE,4,EC202,Signals & Systems,25,51,76,2025-11-13,Pass,A
+STU079,Abhishek Bhatia,ECE,4,EC203,Microprocessors & Interfacing,23,54,77,2025-11-16,Pass,A
+STU079,Abhishek Bhatia,ECE,4,EC204,Communication Systems,22,52,74,2025-11-19,Pass,A
+STU080,Kunal Choudhary,ECE,4,EC201,Digital Electronics,21,60,81,2025-11-11,Pass,A+
+STU080,Kunal Choudhary,ECE,4,EC202,Signals & Systems,12,30,42,2025-11-13,Pass,D
+STU080,Kunal Choudhary,ECE,4,EC203,Microprocessors & Interfacing,21,51,72,2025-11-16,Pass,A
+STU080,Kunal Choudhary,ECE,4,EC204,Communication Systems,16,37,53,2025-11-19,Pass,C
+STU081,Arjun Mehta,ECE,4,EC201,Digital Electronics,26,53,79,2025-11-11,Pass,A
+STU081,Arjun Mehta,ECE,4,EC202,Signals & Systems,25,55,80,2025-11-13,Pass,A+
+STU081,Arjun Mehta,ECE,4,EC203,Microprocessors & Interfacing,24,52,76,2025-11-16,Pass,A
+STU081,Arjun Mehta,ECE,4,EC204,Communication Systems,25,58,83,2025-11-19,Pass,A+
+STU082,Sakshi Deshmukh,ECE,4,EC201,Digital Electronics,18,43,61,2025-11-11,Pass,B
+STU082,Sakshi Deshmukh,ECE,4,EC202,Signals & Systems,19,37,56,2025-11-13,Pass,C
+STU082,Sakshi Deshmukh,ECE,4,EC203,Microprocessors & Interfacing,21,49,70,2025-11-16,Pass,A
+STU082,Sakshi Deshmukh,ECE,4,EC204,Communication Systems,18,38,56,2025-11-19,Pass,C
+STU083,Varun Sinha,ECE,4,EC201,Digital Electronics,14,29,43,2025-11-11,Pass,D
+STU083,Varun Sinha,ECE,4,EC202,Signals & Systems,18,40,58,2025-11-13,Pass,C
+STU083,Varun Sinha,ECE,4,EC203,Microprocessors & Interfacing,17,-5,12,2025-11-16,Pass,C
+STU083,Varun Sinha,ECE,4,EC204,Communication Systems,15,39,54,2025-11-19,Pass,C
+STU084,Aditi Joshi,ECE,4,EC201,Digital Electronics,17,36,53,2025-11-11,Pass,C
+STU084,Aditi Joshi,ECE,4,EC202,Signals & Systems,16,43,59,2025-11-13,Pass,C
+STU084,Aditi Joshi,ECE,4,EC203,Microprocessors & Interfacing,22,42,64,2025-11-16,Pass,B
+STU084,Aditi Joshi,ECE,4,EC204,Communication Systems,18,29,47,2025-11-19,Pass,D
+STU085,Pooja Reddy,ECE,4,EC201,Digital Electronics,,,,2025-11-11,Absent,AB
+STU085,Pooja Reddy,ECE,4,EC202,Signals & Systems,15,46,61,2025-11-13,Pass,B
+STU085,Pooja Reddy,ECE,4,EC203,Microprocessors & Interfacing,19,39,58,2025-11-16,Pass,C
+STU085,Pooja Reddy,ECE,4,EC204,Communication Systems,22,56,78,2025-11-19,Pass,A
+STU086,Meera Iyer,ECE,4,EC201,Digital Electronics,18,44,62,2025-11-11,Pass,B
+STU086,Meera Iyer,ECE,4,EC202,Signals & Systems,18,40,58,2025-11-13,Pass,C
+STU086,Meera Iyer,ECE,4,EC203,Microprocessors & Interfacing,25,50,75,2025-11-16,Pass,A
+STU086,Meera Iyer,ECE,4,EC204,Communication Systems,23,55,78,2025-11-19,Pass,A
+STU087,Rohan Sinha,ECE,4,EC201,Digital Electronics,22,54,76,2025-11-11,Pass,A
+STU087,Rohan Sinha,ECE,4,EC202,Signals & Systems,23,40,63,2025-11-13,Pass,B
+STU087,Rohan Sinha,ECE,4,EC203,Microprocessors & Interfacing,24,57,81,2025-11-16,Pass,A+
+STU087,Rohan Sinha,ECE,4,EC204,Communication Systems,26,55,81,2025-11-19,Pass,A+
+STU088,Priya Chatterjee,ECE,4,EC201,Digital Electronics,20,53,73,2025-11-11,Pass,A
+STU088,Priya Chatterjee,ECE,4,EC202,Signals & Systems,12,21,33,2025-11-13,Fail,F
+STU088,Priya Chatterjee,ECE,4,EC203,Microprocessors & Interfacing,15,33,48,2025-11-16,Pass,D
+STU088,Priya Chatterjee,ECE,4,EC204,Communication Systems,9,30,39,2025-11-19,Fail,F
+STU089,Shreya Mehta,ECE,4,EC201,Digital Electronics,22,53,75,2025-11-11,Pass,A
+STU089,Shreya Mehta,ECE,4,EC202,Signals & Systems,21,50,71,2025-11-13,Pass,A
+STU089,Shreya Mehta,ECE,4,EC203,Microprocessors & Interfacing,28,55,83,2025-11-16,Pass,A+
+STU089,Shreya Mehta,ECE,4,EC204,Communication Systems,26,56,82,2025-11-19,Pass,A+
+STU090,Ishita Srivastava,ECE,4,EC201,Digital Electronics,17,47,64,2025-11-11,Pass,B
+STU090,Ishita Srivastava,ECE,4,EC202,Signals & Systems,10,25,35,2025-11-13,Fail,F
+STU090,Ishita Srivastava,ECE,4,EC203,Microprocessors & Interfacing,13,48,61,2025-11-16,Pass,B
+STU090,Ishita Srivastava,ECE,4,EC204,Communication Systems,18,48,66,2025-11-19,Pass,B
+STU091,Tanvi Bhatia,ME,3,ME201,Engineering Thermodynamics,27,59,86,2025-11-11,Pass,A+
+STU091,Tanvi Bhatia,ME,3,ME202,Fluid Mechanics,26,60,86,2025-11-13,Pass,A+
+STU091,Tanvi Bhatia,ME,3,ME203,Manufacturing Processes,26,59,85,2025-11-16,Pass,A+
+STU091,Tanvi Bhatia,ME,3,ME204,Strength of Materials,26,60,86,2025-11-19,Pass,A+
+STU092,Riya Deshmukh,ME,3,ME201,Engineering Thermodynamics,24,57,81,2025-11-11,Pass,A+
+STU092,Riya Deshmukh,ME,3,ME202,Fluid Mechanics,25,56,81,2025-11-13,Pass,A+
+STU092,Riya Deshmukh,ME,3,ME203,Manufacturing Processes,25,56,81,2025-11-16,Pass,A+
+STU092,Riya Deshmukh,ME,3,ME204,Strength of Materials,24,57,81,2025-11-19,Pass,A+
+STU093,Nandini Trivedi,ME,3,ME201,Engineering Thermodynamics,20,52,72,2025-11-11,Pass,A
+STU093,Nandini Trivedi,ME,3,ME202,Fluid Mechanics,20,53,73,2025-11-13,Pass,A
+STU093,Nandini Trivedi,ME,3,ME203,Manufacturing Processes,21,48,69,2025-11-16,Pass,B
+STU093,Nandini Trivedi,ME,3,ME204,Strength of Materials,20,49,69,2025-11-19,Pass,B
+STU094,Pranav Kulkarni,ME,3,ME201,Engineering Thermodynamics,9,26,35,2025-11-11,Fail,F
+STU094,Pranav Kulkarni,ME,3,ME202,Fluid Mechanics,13,33,46,2025-11-13,Pass,D
+STU094,Pranav Kulkarni,ME,3,ME203,Manufacturing Processes,14,31,45,2025-11-16,Pass,D
+STU094,Pranav Kulkarni,ME,3,ME204,Strength of Materials,13,45,58,2025-11-19,Pass,C
+STU095,Rohan Deshmukh,ME,3,ME201,Engineering Thermodynamics,24,58,82,2025-11-11,Pass,A+
+STU095,Rohan Deshmukh,ME,3,ME202,Fluid Mechanics,23,46,69,2025-11-13,Pass,B
+STU095,Rohan Deshmukh,ME,3,ME203,Manufacturing Processes,21,56,77,2025-11-16,Pass,A
+STU095,Rohan Deshmukh,ME,3,ME204,Strength of Materials,26,52,78,2025-11-19,Pass,A
+STU096,Akanksha Bansal,ME,3,ME201,Engineering Thermodynamics,14,34,48,2025-11-11,Pass,D
+STU096,Akanksha Bansal,ME,3,ME202,Fluid Mechanics,,,,2025-11-13,Absent,AB
+STU096,Akanksha Bansal,ME,3,ME203,Manufacturing Processes,14,41,55,2025-11-16,Pass,C
+STU096,Akanksha Bansal,ME,3,ME204,Strength of Materials,15,38,53,2025-11-19,Pass,C
+STU097,Priya Rastogi,ME,3,ME201,Engineering Thermodynamics,11,36,47,2025-11-11,Pass,D
+STU097,Priya Rastogi,ME,3,ME202,Fluid Mechanics,13,44,57,2025-11-13,Pass,C
+STU097,Priya Rastogi,ME,3,ME203,Manufacturing Processes,17,37,54,2025-11-16,Pass,C
+STU097,Priya Rastogi,ME,3,ME204,Strength of Materials,20,42,62,2025-11-19,Pass,B
+STU098,Yash Tiwari,ME,3,ME201,Engineering Thermodynamics,23,43,66,2025-11-11,Pass,B
+STU098,Yash Tiwari,ME,3,ME202,Fluid Mechanics,22,53,75,2025-11-13,Pass,A
+STU098,Yash Tiwari,ME,3,ME203,Manufacturing Processes,22,,,2025-11-16,,
+STU098,Yash Tiwari,ME,3,ME204,Strength of Materials,14,36,50,2025-11-19,Pass,C
+STU099,Manav Rastogi,ME,3,ME201,Engineering Thermodynamics,22,44,66,2025-11-11,Pass,B
+STU099,Manav Rastogi,ME,3,ME202,Fluid Mechanics,16,46,62,2025-11-13,Pass,B
+STU099,Manav Rastogi,ME,3,ME203,Manufacturing Processes,19,53,72,2025-11-16,Pass,A
+STU099,Manav Rastogi,ME,3,ME204,Strength of Materials,21,31,52,2025-11-19,Pass,C
+STU100,Kabir Gupta,ME,3,ME201,Engineering Thermodynamics,25,42,67,2025-11-11,Pass,B
+STU100,Kabir Gupta,ME,3,ME202,Fluid Mechanics,24,58,82,2025-11-13,Pass,A+
+STU100,Kabir Gupta,ME,3,ME203,Manufacturing Processes,24,50,74,2025-11-16,Pass,A
+STU100,Kabir Gupta,ME,3,ME204,Strength of Materials,22,60,82,2025-11-19,Pass,A+
+STU101,Aditi Goel,ME,3,ME201,Engineering Thermodynamics,19,42,61,2025-11-11,Pass,B
+STU101,Aditi Goel,ME,3,ME202,Fluid Mechanics,16,36,52,2025-11-13,Pass,C
+STU101,Aditi Goel,ME,3,ME203,Manufacturing Processes,13,36,49,2025-11-16,Pass,D
+STU101,Aditi Goel,ME,3,ME204,Strength of Materials,19,46,65,2025-11-19,Pass,B
+STU102,Tushar Bhatia,ME,3,ME201,Engineering Thermodynamics,21,58,79,2025-11-11,Pass,A
+STU102,Tushar Bhatia,ME,3,ME202,Fluid Mechanics,27,53,80,2025-11-13,Pass,A+
+STU102,Tushar Bhatia,ME,3,ME203,Manufacturing Processes,23,59,82,2025-11-16,Pass,A+
+STU102,Tushar Bhatia,ME,3,ME204,Strength of Materials,27,48,75,2025-11-19,Pass,A
+STU103,Aditi Iyer,ME,3,ME201,Engineering Thermodynamics,17,41,58,2025-11-11,Pass,C
+STU103,Aditi Iyer,ME,3,ME202,Fluid Mechanics,18,43,61,2025-11-13,Pass,B
+STU103,Aditi Iyer,ME,3,ME203,Manufacturing Processes,24,48,72,2025-11-16,Pass,A
+STU103,Aditi Iyer,ME,3,ME204,Strength of Materials,21,55,76,2025-11-19,Pass,A
+STU104,Reyansh Trivedi,ME,3,ME201,Engineering Thermodynamics,,,,2025-11-11,Absent,AB
+STU104,Reyansh Trivedi,ME,3,ME202,Fluid Mechanics,12,28,40,2025-11-13,Pass,D
+STU104,Reyansh Trivedi,ME,3,ME203,Manufacturing Processes,17,46,63,2025-11-16,Pass,B
+STU104,Reyansh Trivedi,ME,3,ME204,Strength of Materials,18,38,56,2025-11-19,Pass,C
+STU105,Ishita Banerjee,ME,3,ME201,Engineering Thermodynamics,20,45,65,2025-11-11,Pass,B
+STU105,Ishita Banerjee,ME,3,ME202,Fluid Mechanics,21,33,54,2025-11-13,Pass,C
+STU105,Ishita Banerjee,ME,3,ME203,Manufacturing Processes,21,43,64,2025-11-16,Pass,B
+STU105,Ishita Banerjee,ME,3,ME204,Strength of Materials,20,48,68,2025-11-19,Pass,B
+STU106,Pooja Sinha,ME,4,ME201,Engineering Thermodynamics,21,41,62,2025-11-11,Pass,B
+STU106,Pooja Sinha,ME,4,ME202,Fluid Mechanics,18,40,58,2025-11-13,Pass,C
+STU106,Pooja Sinha,ME,4,ME203,Manufacturing Processes,16,40,56,2025-11-16,Pass,C
+STU106,Pooja Sinha,ME,4,ME204,Strength of Materials,18,42,60,2025-11-19,Pass,B
+STU107,Sanya Trivedi,ME,4,ME201,Engineering Thermodynamics,22,54,76,2025-11-11,Pass,A
+STU107,Sanya Trivedi,ME,4,ME202,Fluid Mechanics,23,57,80,2025-11-13,Pass,A+
+STU107,Sanya Trivedi,ME,4,ME203,Manufacturing Processes,25,54,79,2025-11-16,Pass,A
+STU107,Sanya Trivedi,ME,4,ME204,Strength of Materials,23,54,77,2025-11-19,Pass,A
+STU108,Ishita Mehta,ME,4,ME201,Engineering Thermodynamics,16,54,70,2025-11-11,Pass,A
+STU108,Ishita Mehta,ME,4,ME202,Fluid Mechanics,22,55,77,2025-11-13,Pass,A
+STU108,Ishita Mehta,ME,4,ME203,Manufacturing Processes,18,52,70,2025-11-16,Pass,A
+STU108,Ishita Mehta,ME,4,ME204,Strength of Materials,22,50,72,2025-11-19,Pass,A
+STU109,Sanya Nair,ME,4,ME201,Engineering Thermodynamics,24,60,84,2025-11-11,Pass,A+
+STU109,Sanya Nair,ME,4,ME202,Fluid Mechanics,23,55,78,2025-11-13,Pass,A
+STU109,Sanya Nair,ME,4,ME203,Manufacturing Processes,25,56,81,2025-11-16,Pass,A+
+STU109,Sanya Nair,ME,4,ME204,Strength of Materials,,58,,2025-11-19,,
+STU110,Tushar Banerjee,ME,4,ME201,Engineering Thermodynamics,0,0,0,2025-11-11,Fail,F
+STU110,Tushar Banerjee,ME,4,ME202,Fluid Mechanics,14,29,43,2025-11-13,Pass,D
+STU110,Tushar Banerjee,ME,4,ME203,Manufacturing Processes,12,24,36,2025-11-16,Fail,F
+STU110,Tushar Banerjee,ME,4,ME204,Strength of Materials,16,32,48,2025-11-19,Pass,D
+STU111,Aarav Sinha,ME,4,ME201,Engineering Thermodynamics,23,57,80,2025-11-11,Pass,A+
+STU111,Aarav Sinha,ME,4,ME202,Fluid Mechanics,27,55,82,2025-11-13,Pass,A+
+STU111,Aarav Sinha,ME,4,ME203,Manufacturing Processes,20,62,82,2025-11-16,Pass,A+
+STU111,Aarav Sinha,ME,4,ME204,Strength of Materials,22,56,78,2025-11-19,Pass,A
+STU112,Harsh Banerjee,ME,4,ME201,Engineering Thermodynamics,17,42,59,2025-11-11,Pass,C
+STU112,Harsh Banerjee,ME,4,ME202,Fluid Mechanics,19,50,69,2025-11-13,Pass,B
+STU112,Harsh Banerjee,ME,4,ME203,Manufacturing Processes,26,51,77,2025-11-16,Pass,A
+STU112,Harsh Banerjee,ME,4,ME204,Strength of Materials,19,40,59,2025-11-19,Pass,C
+STU113,Shreya Pandey,ME,4,ME201,Engineering Thermodynamics,15,40,55,2025-11-11,Pass,C
+STU113,Shreya Pandey,ME,4,ME202,Fluid Mechanics,17,40,57,2025-11-13,Pass,C
+STU113,Shreya Pandey,ME,4,ME203,Manufacturing Processes,23,52,75,2025-11-16,Pass,A
+STU113,Shreya Pandey,ME,4,ME204,Strength of Materials,21,45,66,2025-11-19,Pass,B
+STU114,Meera Reddy,ME,4,ME201,Engineering Thermodynamics,22,53,75,2025-11-11,Pass,A
+STU114,Meera Reddy,ME,4,ME202,Fluid Mechanics,26,56,82,2025-11-13,Pass,A+
+STU114,Meera Reddy,ME,4,ME203,Manufacturing Processes,17,51,68,2025-11-16,Pass,B
+STU114,Meera Reddy,ME,4,ME204,Strength of Materials,20,57,77,2025-11-19,Pass,A
+STU115,Meera Mishra,ME,4,ME201,Engineering Thermodynamics,19,30,49,2025-11-11,Pass,D
+STU115,Meera Mishra,ME,4,ME202,Fluid Mechanics,18,53,71,2025-11-13,Pass,A
+STU115,Meera Mishra,ME,4,ME203,Manufacturing Processes,19,43,62,2025-11-16,Pass,B
+STU115,Meera Mishra,ME,4,ME204,Strength of Materials,22,53,75,2025-11-19,Pass,A
+STU116,Dev Joshi,ME,4,ME201,Engineering Thermodynamics,21,39,60,2025-11-11,Pass,B
+STU116,Dev Joshi,ME,4,ME202,Fluid Mechanics,16,41,57,2025-11-13,Pass,C
+STU116,Dev Joshi,ME,4,ME203,Manufacturing Processes,22,46,68,2025-11-16,Pass,B
+STU116,Dev Joshi,ME,4,ME204,Strength of Materials,19,46,65,2025-11-19,Pass,B
+STU117,Vihaan Kulkarni,ME,4,ME201,Engineering Thermodynamics,16,53,69,2025-11-11,Pass,B
+STU117,Vihaan Kulkarni,ME,4,ME202,Fluid Mechanics,17,48,65,2025-11-13,Pass,B
+STU117,Vihaan Kulkarni,ME,4,ME203,Manufacturing Processes,19,47,66,2025-11-16,Pass,B
+STU117,Vihaan Kulkarni,ME,4,ME204,Strength of Materials,26,57,83,2025-11-19,Pass,A+
+STU118,Pranav Deshmukh,ME,4,ME201,Engineering Thermodynamics,25,54,79,2025-11-11,Pass,A
+STU118,Pranav Deshmukh,ME,4,ME202,Fluid Mechanics,19,56,75,2025-11-13,Pass,A
+STU118,Pranav Deshmukh,ME,4,ME203,Manufacturing Processes,24,56,80,2025-11-16,Pass,A+
+STU118,Pranav Deshmukh,ME,4,ME204,Strength of Materials,,,,2025-11-19,Absent,AB
+STU119,Swati Mehta,ME,4,ME201,Engineering Thermodynamics,18,41,59,2025-11-11,Pass,C
+STU119,Swati Mehta,ME,4,ME202,Fluid Mechanics,16,33,49,2025-11-13,Pass,D
+STU119,Swati Mehta,ME,4,ME203,Manufacturing Processes,18,47,65,2025-11-16,Pass,B
+STU119,Swati Mehta,ME,4,ME204,Strength of Materials,15,46,61,2025-11-19,Pass,B
+STU120,Ritika Sharma,ME,4,ME201,Engineering Thermodynamics,20,59,79,2025-11-11,Pass,A
+STU120,Ritika Sharma,ME,4,ME202,Fluid Mechanics,23,52,75,2025-11-13,Pass,A
+STU120,Ritika Sharma,ME,4,ME203,Manufacturing Processes,22,53,75,2025-11-16,Pass,A
+STU120,Ritika Sharma,ME,4,ME204,Strength of Materials,23,57,80,2025-11-19,Pass,A+
+STU001,Kabir Verma,CSE,3,CS201,Data Structures & Algorithms,28,66,94,2025-11-10,Pass,A+
+STU011,Ishita Bansal,CSE,3,CS203,Python for Data Analytics,20,55,75,2025-11-15,Pass,A
+STU032,Meera Gupta,IT,3,IT202,Software Engineering,25,59,84,2025-11-12,Pass,A+
+STU053,Manav Verma,IT,4,IT203,Data Warehousing & BI,20,53,73,2025-11-15,Pass,A
+STU079,Abhishek Bhatia,ECE,4,EC204,Communication Systems,22,52,74,2025-11-19,Pass,A
+STU106,Pooja Sinha,ME,4,ME201,Engineering Thermodynamics,21,41,62,2025-11-11,Pass,B
+STU010,Nikhil Tiwari,CSE,3,SUB999,Unknown Elective,20,45,65,2025-11-20,Pass,B
+STU040,Vihaan Nair,IT,3,XX101,Legacy Module,18,40,58,2025-11-20,Pass,C
+INVALID_ID,Test Orphan One,CSE,3,CS201,Data Structures & Algorithms,22,50,72,2025-11-10,Pass,A

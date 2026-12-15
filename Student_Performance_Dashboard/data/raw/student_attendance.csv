@@ -1,0 +1,486 @@
+Student_ID,Subject_ID,Subject_Name,Total_Classes,Attended_Classes,Attendance_Percentage
+STU001,CS201,Data Structures & Algorithms,60,58,96.67
+STU001,CS202,Database Management Systems,60,58,96.67
+STU001,CS203,Python for Data Analytics,60,58,96.67
+STU001,CS204,Operating Systems,60,58,96.67
+STU002,CS201,Data Structures & Algorithms,60,55,91.67
+STU002,CS202,Database Management Systems,60,55,91.67
+STU002,CS203,Python for Data Analytics,60,55,91.67
+STU002,CS204,Operating Systems,60,55,91.67
+STU003,CS201,Data Structures & Algorithms,60,53,88.33
+STU003,CS202,Database Management Systems,60,53,88.33
+STU003,CS203,Python for Data Analytics,60,53,88.33
+STU003,CS204,Operating Systems,60,53,88.33
+STU004,CS201,Data Structures & Algorithms,50,35,70.0
+STU004,CS202,Database Management Systems,55,46,83.64
+STU004,CS203,Python for Data Analytics,60,40,66.67
+STU004,CS204,Operating Systems,60,46,76.67
+STU005,CS201,Data Structures & Algorithms,60,45,75.0
+STU005,CS202,Database Management Systems,45,36,80.0
+STU005,CS203,Python for Data Analytics,55,39,70.91
+STU005,CS204,Operating Systems,50,35,70.0
+STU006,CS201,Data Structures & Algorithms,55,36,65.45
+STU006,CS202,Database Management Systems,55,32,58.18
+STU006,CS203,Python for Data Analytics,60,39,65.0
+STU006,CS204,Operating Systems,45,32,71.11
+STU007,CS201,Data Structures & Algorithms,50,43,86.0
+STU007,CS202,Database Management Systems,45,38,84.44
+STU007,CS203,Python for Data Analytics,45,40,88.89
+STU007,CS204,Operating Systems,50,35,70.0
+STU008,CS201,Data Structures & Algorithms,45,43,86.06
+STU008,CS202,Database Management Systems,60,50,83.33
+STU008,CS203,Python for Data Analytics,50,50,100.0
+STU008,CS204,Operating Systems,50,42,84.0
+STU009,CS201,Data Structures & Algorithms,55,44,80.0
+STU009,CS202,Database Management Systems,60,49,81.67
+STU009,CS203,Python for Data Analytics,60,48,80.0
+STU009,CS204,Operating Systems,50,42,84.0
+STU010,CS201,Data Structures & Algorithms,50,45,90.0
+STU010,CS202,Database Management Systems,55,48,87.27
+STU010,CS203,Python for Data Analytics,60,60,100.0
+STU010,CS204,Operating Systems,55,55,100.0
+STU011,CS201,Data Structures & Algorithms,55,48,87.27
+STU011,CS202,Database Management Systems,55,47,85.45
+STU011,CS203,Python for Data Analytics,60,57,95.0
+STU011,CS204,Operating Systems,60,55,91.67
+STU012,CS201,Data Structures & Algorithms,60,40,66.67
+STU012,CS202,Database Management Systems,55,29,52.73
+STU012,CS203,Python for Data Analytics,60,45,75.0
+STU012,CS204,Operating Systems,60,42,70.0
+STU013,CS201,Data Structures & Algorithms,50,43,86.0
+STU013,CS202,Database Management Systems,55,46,83.64
+STU013,CS203,Python for Data Analytics,45,40,88.89
+STU013,CS204,Operating Systems,45,36,80.0
+STU014,CS201,Data Structures & Algorithms,60,50,83.33
+STU014,CS202,Database Management Systems,55,49,89.09
+STU014,CS203,Python for Data Analytics,45,40,88.89
+STU014,CS204,Operating Systems,45,41,91.11
+STU015,CS201,Data Structures & Algorithms,60,45,75.0
+STU015,CS202,Database Management Systems,60,45,75.0
+STU015,CS203,Python for Data Analytics,60,45,75.0
+STU015,CS204,Operating Systems,60,45,75.0
+STU016,CS201,Data Structures & Algorithms,50,37,74.0
+STU016,CS202,Database Management Systems,50,37,74.0
+STU016,CS203,Python for Data Analytics,50,37,74.0
+STU016,CS204,Operating Systems,50,37,74.0
+STU017,CS201,Data Structures & Algorithms,50,47,94.0
+STU017,CS202,Database Management Systems,50,50,100.0
+STU017,CS203,Python for Data Analytics,50,50,100.0
+STU017,CS204,Operating Systems,60,60,100.0
+STU018,CS201,Data Structures & Algorithms,45,43,95.56
+STU018,CS202,Database Management Systems,45,36,80.0
+STU018,CS203,Python for Data Analytics,45,42,93.33
+STU018,CS204,Operating Systems,55,46,83.64
+STU019,CS201,Data Structures & Algorithms,45,26,57.78
+STU019,CS202,Database Management Systems,45,22,48.89
+STU019,CS203,Python for Data Analytics,50,31,62.0
+STU019,CS204,Operating Systems,45,29,64.44
+STU020,CS201,Data Structures & Algorithms,50,40,80.0
+STU020,CS202,Database Management Systems,45,36,80.0
+STU020,CS203,Python for Data Analytics,50,42,84.0
+STU020,CS204,Operating Systems,50,45,90.0
+STU021,CS201,Data Structures & Algorithms,60,49,81.67
+STU021,CS202,Database Management Systems,50,44,88.0
+STU021,CS203,Python for Data Analytics,45,37,82.22
+STU021,CS204,Operating Systems,55,47,85.45
+STU022,CS201,Data Structures & Algorithms,50,39,78.0
+STU022,CS202,Database Management Systems,45,35,77.78
+STU022,CS203,Python for Data Analytics,60,54,90.0
+STU022,CS204,Operating Systems,45,35,77.78
+STU023,CS201,Data Structures & Algorithms,55,29,52.73
+STU023,CS202,Database Management Systems,45,27,60.0
+STU023,CS203,Python for Data Analytics,60,40,66.67
+STU023,CS204,Operating Systems,45,28,62.22
+STU024,CS201,Data Structures & Algorithms,60,42,70.0
+STU024,CS202,Database Management Systems,45,35,77.78
+STU024,CS203,Python for Data Analytics,50,42,84.0
+STU024,CS204,Operating Systems,55,46,83.64
+STU025,CS201,Data Structures & Algorithms,60,60,100.0
+STU025,CS202,Database Management Systems,60,55,91.67
+STU025,CS203,Python for Data Analytics,45,44,97.78
+STU025,CS204,Operating Systems,60,55,91.67
+STU026,CS201,Data Structures & Algorithms,50,35,70.0
+STU026,CS202,Database Management Systems,45,31,68.89
+STU026,CS203,Python for Data Analytics,50,39,78.0
+STU026,CS204,Operating Systems,50,41,82.0
+STU027,CS201,Data Structures & Algorithms,45,40,88.89
+STU027,CS202,Database Management Systems,0,0,0.0
+STU027,CS203,Python for Data Analytics,60,52,86.67
+STU027,CS204,Operating Systems,45,40,88.89
+STU028,CS201,Data Structures & Algorithms,60,52,86.67
+STU028,CS202,Database Management Systems,60,48,80.0
+STU028,CS203,Python for Data Analytics,50,40,80.0
+STU028,CS204,Operating Systems,45,36,80.0
+STU029,CS201,Data Structures & Algorithms,60,41,68.33
+STU029,CS202,Database Management Systems,60,40,66.67
+STU029,CS203,Python for Data Analytics,60,34,56.67
+STU029,CS204,Operating Systems,50,36,72.0
+STU030,CS201,Data Structures & Algorithms,50,39,78.0
+STU030,CS202,Database Management Systems,45,39,86.67
+STU030,CS203,Python for Data Analytics,55,41,74.55
+STU030,CS204,Operating Systems,55,40,72.73
+STU031,IT201,Web Engineering & APIs,60,57,95.0
+STU031,IT202,Software Engineering,60,57,95.0
+STU031,IT203,Data Warehousing & BI,60,57,95.0
+STU031,IT204,Computer Networks,60,57,95.0
+STU032,IT201,Web Engineering & APIs,50,37,74.0
+STU032,IT202,Software Engineering,60,45,75.0
+STU032,IT203,Data Warehousing & BI,55,46,83.64
+STU032,IT204,Computer Networks,55,42,76.36
+STU033,IT201,Web Engineering & APIs,45,41,91.11
+STU033,IT202,Software Engineering,55,40,72.73
+STU033,IT203,Data Warehousing & BI,45,39,86.67
+STU033,IT204,Computer Networks,50,34,68.0
+STU034,IT201,Web Engineering & APIs,55,46,83.64
+STU034,IT202,Software Engineering,55,47,85.45
+STU034,IT203,Data Warehousing & BI,60,48,80.0
+STU034,IT204,Computer Networks,60,38,63.33
+STU035,IT201,Web Engineering & APIs,55,48,87.27
+STU035,IT202,Software Engineering,45,39,86.67
+STU035,IT203,Data Warehousing & BI,45,40,88.89
+STU035,IT204,Computer Networks,60,54,90.0
+STU036,IT201,Web Engineering & APIs,45,37,82.22
+STU036,IT202,Software Engineering,50,41,72.5
+STU036,IT203,Data Warehousing & BI,55,32,58.18
+STU036,IT204,Computer Networks,55,36,65.45
+STU037,IT201,Web Engineering & APIs,60,37,61.67
+STU037,IT202,Software Engineering,45,25,55.56
+STU037,IT203,Data Warehousing & BI,60,38,63.33
+STU037,IT204,Computer Networks,45,27,60.0
+STU038,IT201,Web Engineering & APIs,50,25,50.0
+STU038,IT202,Software Engineering,60,30,50.0
+STU038,IT203,Data Warehousing & BI,60,32,53.33
+STU038,IT204,Computer Networks,55,27,49.09
+STU039,IT201,Web Engineering & APIs,60,47,78.33
+STU039,IT202,Software Engineering,45,35,77.78
+STU039,IT203,Data Warehousing & BI,55,44,80.0
+STU039,IT204,Computer Networks,50,39,78.0
+STU040,IT201,Web Engineering & APIs,45,28,62.22
+STU040,IT202,Software Engineering,50,35,70.0
+STU040,IT203,Data Warehousing & BI,45,31,68.89
+STU040,IT204,Computer Networks,45,32,71.11
+STU041,IT201,Web Engineering & APIs,45,38,84.44
+STU041,IT202,Software Engineering,50,42,84.0
+STU041,IT203,Data Warehousing & BI,60,55,91.67
+STU041,IT204,Computer Networks,55,46,83.64
+STU042,IT201,Web Engineering & APIs,45,29,64.44
+STU042,IT202,Software Engineering,60,41,68.33
+STU042,IT203,Data Warehousing & BI,60,48,80.0
+STU042,IT204,Computer Networks,60,34,56.67
+STU043,IT201,Web Engineering & APIs,45,34,75.56
+STU043,IT202,Software Engineering,60,51,85.0
+STU043,IT203,Data Warehousing & BI,55,46,83.64
+STU043,IT204,Computer Networks,50,43,86.0
+STU044,IT201,Web Engineering & APIs,45,41,91.11
+STU044,IT202,Software Engineering,55,55,100.0
+STU044,IT203,Data Warehousing & BI,55,48,87.27
+STU044,IT204,Computer Networks,45,42,93.33
+STU045,IT201,Web Engineering & APIs,55,48,87.27
+STU045,IT202,Software Engineering,45,37,82.22
+STU045,IT203,Data Warehousing & BI,45,40,88.89
+STU045,IT204,Computer Networks,45,39,86.67
+STU046,IT201,Web Engineering & APIs,60,45,75.0
+STU046,IT202,Software Engineering,60,43,71.67
+STU046,IT203,Data Warehousing & BI,45,34,75.56
+STU046,IT204,Computer Networks,55,53,96.36
+STU047,IT201,Web Engineering & APIs,60,55,91.67
+STU047,IT202,Software Engineering,45,40,88.89
+STU047,IT203,Data Warehousing & BI,60,48,80.0
+STU047,IT204,Computer Networks,45,39,86.67
+STU048,IT201,Web Engineering & APIs,45,40,88.89
+STU048,IT202,Software Engineering,50,46,92.0
+STU048,IT203,Data Warehousing & BI,45,39,86.67
+STU048,IT204,Computer Networks,45,38,84.44
+STU049,IT201,Web Engineering & APIs,50,55,110.0
+STU049,IT202,Software Engineering,45,33,73.33
+STU049,IT203,Data Warehousing & BI,60,37,61.67
+STU049,IT204,Computer Networks,50,35,70.0
+STU050,IT201,Web Engineering & APIs,55,53,96.36
+STU050,IT202,Software Engineering,55,51,92.73
+STU050,IT203,Data Warehousing & BI,60,55,91.67
+STU050,IT204,Computer Networks,50,47,94.0
+STU051,IT201,Web Engineering & APIs,60,54,90.0
+STU051,IT202,Software Engineering,45,34,75.56
+STU051,IT203,Data Warehousing & BI,55,44,80.0
+STU051,IT204,Computer Networks,60,41,68.33
+STU052,IT201,Web Engineering & APIs,50,44,88.0
+STU052,IT202,Software Engineering,45,41,91.11
+STU052,IT203,Data Warehousing & BI,45,41,91.11
+STU052,IT204,Computer Networks,45,40,88.89
+STU053,IT201,Web Engineering & APIs,55,43,78.18
+STU053,IT202,Software Engineering,55,41,74.55
+STU053,IT203,Data Warehousing & BI,45,40,88.89
+STU053,IT204,Computer Networks,60,46,76.67
+STU054,IT201,Web Engineering & APIs,50,43,86.0
+STU054,IT202,Software Engineering,60,48,80.0
+STU054,IT203,Data Warehousing & BI,45,39,86.67
+STU054,IT204,Computer Networks,50,48,96.0
+STU055,IT201,Web Engineering & APIs,45,45,100.0
+STU055,IT202,Software Engineering,45,43,95.56
+STU055,IT203,Data Warehousing & BI,60,60,100.0
+STU055,IT204,Computer Networks,60,60,100.0
+STU056,IT201,Web Engineering & APIs,60,56,93.33
+STU056,IT202,Software Engineering,45,42,93.33
+STU056,IT203,Data Warehousing & BI,45,42,93.33
+STU056,IT204,Computer Networks,55,55,100.0
+STU057,IT201,Web Engineering & APIs,60,57,95.0
+STU057,IT202,Software Engineering,55,55,100.0
+STU057,IT203,Data Warehousing & BI,55,55,100.0
+STU057,IT204,Computer Networks,55,54,98.18
+STU058,IT201,Web Engineering & APIs,60,53,88.33
+STU058,IT202,Software Engineering,50,49,98.0
+STU058,IT203,Data Warehousing & BI,60,52,86.67
+STU058,IT204,Computer Networks,60,60,100.0
+STU059,IT201,Web Engineering & APIs,45,38,84.44
+STU059,IT202,Software Engineering,50,41,82.0
+STU059,IT203,Data Warehousing & BI,60,48,80.0
+STU059,IT204,Computer Networks,60,49,81.67
+STU060,IT201,Web Engineering & APIs,55,53,96.36
+STU060,IT202,Software Engineering,60,54,90.0
+STU060,IT203,Data Warehousing & BI,55,55,100.0
+STU060,IT204,Computer Networks,60,50,83.33
+STU061,EC201,Digital Electronics,60,54,90.0
+STU061,EC202,Signals & Systems,60,54,90.0
+STU061,EC203,Microprocessors & Interfacing,60,54,90.0
+STU061,EC204,Communication Systems,60,54,90.0
+STU062,EC201,Digital Electronics,45,44,97.78
+STU062,EC202,Signals & Systems,50,41,82.0
+STU062,EC203,Microprocessors & Interfacing,60,52,86.67
+STU062,EC204,Communication Systems,60,52,86.67
+STU063,EC201,Digital Electronics,55,35,63.64
+STU063,EC202,Signals & Systems,55,41,74.55
+STU063,EC203,Microprocessors & Interfacing,50,27,54.0
+STU063,EC204,Communication Systems,55,35,63.64
+STU064,EC201,Digital Electronics,50,39,78.0
+STU064,EC202,Signals & Systems,45,41,91.11
+STU064,EC203,Microprocessors & Interfacing,55,42,76.36
+STU064,EC204,Communication Systems,50,43,86.0
+STU065,EC201,Digital Electronics,55,45,81.82
+STU065,EC202,Signals & Systems,50,47,94.0
+STU065,EC203,Microprocessors & Interfacing,60,55,91.67
+STU065,EC204,Communication Systems,60,52,86.67
+STU066,EC201,Digital Electronics,45,36,70.5
+STU066,EC202,Signals & Systems,50,42,84.0
+STU066,EC203,Microprocessors & Interfacing,45,34,75.56
+STU066,EC204,Communication Systems,45,35,77.78
+STU067,EC201,Digital Electronics,60,52,86.67
+STU067,EC202,Signals & Systems,55,50,90.91
+STU067,EC203,Microprocessors & Interfacing,60,51,85.0
+STU067,EC204,Communication Systems,55,41,74.55
+STU068,EC201,Digital Electronics,45,45,100.0
+STU068,EC202,Signals & Systems,50,50,100.0
+STU068,EC203,Microprocessors & Interfacing,60,54,90.0
+STU068,EC204,Communication Systems,45,40,88.89
+STU069,EC201,Digital Electronics,55,29,52.73
+STU069,EC202,Signals & Systems,60,41,68.33
+STU069,EC203,Microprocessors & Interfacing,50,26,52.0
+STU069,EC204,Communication Systems,50,33,66.0
+STU070,EC201,Digital Electronics,60,55,91.67
+STU070,EC202,Signals & Systems,55,55,100.0
+STU070,EC203,Microprocessors & Interfacing,50,45,90.0
+STU070,EC204,Communication Systems,50,42,84.0
+STU071,EC201,Digital Electronics,50,46,92.0
+STU071,EC202,Signals & Systems,55,47,85.45
+STU071,EC203,Microprocessors & Interfacing,50,45,90.0
+STU071,EC204,Communication Systems,45,44,97.78
+STU072,EC201,Digital Electronics,45,26,57.78
+STU072,EC202,Signals & Systems,60,38,63.33
+STU072,EC203,Microprocessors & Interfacing,60,44,73.33
+STU072,EC204,Communication Systems,55,47,85.45
+STU073,EC201,Digital Electronics,45,23,51.11
+STU073,EC202,Signals & Systems,50,37,74.0
+STU073,EC203,Microprocessors & Interfacing,50,39,78.0
+STU073,EC204,Communication Systems,55,35,63.64
+STU074,EC201,Digital Electronics,50,45,90.0
+STU074,EC202,Signals & Systems,45,43,95.56
+STU074,EC203,Microprocessors & Interfacing,60,49,81.67
+STU074,EC204,Communication Systems,0,0,
+STU075,EC201,Digital Electronics,50,44,88.0
+STU075,EC202,Signals & Systems,45,36,80.0
+STU075,EC203,Microprocessors & Interfacing,50,44,88.0
+STU075,EC204,Communication Systems,45,37,82.22
+STU076,EC201,Digital Electronics,60,54,90.0
+STU076,EC202,Signals & Systems,45,44,97.78
+STU076,EC203,Microprocessors & Interfacing,55,52,94.55
+STU076,EC204,Communication Systems,60,56,93.33
+STU077,EC201,Digital Electronics,60,47,78.33
+STU077,EC202,Signals & Systems,50,42,84.0
+STU077,EC203,Microprocessors & Interfacing,50,40,80.0
+STU077,EC204,Communication Systems,45,37,82.22
+STU078,EC201,Digital Electronics,50,30,60.0
+STU078,EC202,Signals & Systems,55,38,69.09
+STU078,EC203,Microprocessors & Interfacing,55,33,60.0
+STU078,EC204,Communication Systems,55,37,67.27
+STU079,EC201,Digital Electronics,50,35,70.0
+STU079,EC202,Signals & Systems,55,44,80.0
+STU079,EC203,Microprocessors & Interfacing,60,39,65.0
+STU079,EC204,Communication Systems,50,38,76.0
+STU080,EC201,Digital Electronics,50,40,80.0
+STU080,EC202,Signals & Systems,45,35,77.78
+STU080,EC203,Microprocessors & Interfacing,50,38,76.0
+STU080,EC204,Communication Systems,60,56,93.33
+STU081,EC201,Digital Electronics,55,48,87.27
+STU081,EC202,Signals & Systems,55,49,89.09
+STU081,EC203,Microprocessors & Interfacing,50,49,98.0
+STU081,EC204,Communication Systems,50,46,92.0
+STU082,EC201,Digital Electronics,50,40,80.0
+STU082,EC202,Signals & Systems,60,54,90.0
+STU082,EC203,Microprocessors & Interfacing,45,40,88.89
+STU082,EC204,Communication Systems,55,45,81.82
+STU083,EC201,Digital Electronics,55,48,87.27
+STU083,EC202,Signals & Systems,45,40,88.89
+STU083,EC203,Microprocessors & Interfacing,50,37,74.0
+STU083,EC204,Communication Systems,60,51,85.0
+STU084,EC201,Digital Electronics,60,41,68.33
+STU084,EC202,Signals & Systems,50,34,68.0
+STU084,EC203,Microprocessors & Interfacing,60,34,56.67
+STU084,EC204,Communication Systems,45,33,73.33
+STU085,EC201,Digital Electronics,45,40,88.89
+STU085,EC202,Signals & Systems,55,46,83.64
+STU085,EC203,Microprocessors & Interfacing,55,44,80.0
+STU085,EC204,Communication Systems,45,39,86.67
+STU086,EC201,Digital Electronics,45,45,100.0
+STU086,EC202,Signals & Systems,60,56,93.33
+STU086,EC203,Microprocessors & Interfacing,50,50,100.0
+STU086,EC204,Communication Systems,55,55,100.0
+STU087,EC201,Digital Electronics,50,40,80.0
+STU087,EC202,Signals & Systems,60,53,88.33
+STU087,EC203,Microprocessors & Interfacing,60,48,80.0
+STU087,EC204,Communication Systems,50,38,76.0
+STU088,EC201,Digital Electronics,60,38,63.33
+STU088,EC202,Signals & Systems,45,25,55.56
+STU088,EC203,Microprocessors & Interfacing,50,30,60.0
+STU088,EC204,Communication Systems,60,31,51.67
+STU089,EC201,Digital Electronics,60,59,98.33
+STU089,EC202,Signals & Systems,45,44,97.78
+STU089,EC203,Microprocessors & Interfacing,55,50,90.91
+STU089,EC204,Communication Systems,60,60,100.0
+STU090,EC201,Digital Electronics,50,37,74.0
+STU090,EC202,Signals & Systems,50,37,74.0
+STU090,EC203,Microprocessors & Interfacing,60,45,75.0
+STU090,EC204,Communication Systems,45,33,73.33
+STU091,ME201,Engineering Thermodynamics,55,51,92.73
+STU091,ME202,Fluid Mechanics,55,46,83.64
+STU091,ME203,Manufacturing Processes,50,45,90.0
+STU091,ME204,Strength of Materials,50,43,86.0
+STU092,ME201,Engineering Thermodynamics,45,29,64.44
+STU092,ME202,Fluid Mechanics,55,32,58.18
+STU092,ME203,Manufacturing Processes,45,36,80.0
+STU092,ME204,Strength of Materials,50,32,64.0
+STU093,ME201,Engineering Thermodynamics,60,47,78.33
+STU093,ME202,Fluid Mechanics,60,42,70.0
+STU093,ME203,Manufacturing Processes,60,47,78.33
+STU093,ME204,Strength of Materials,60,50,83.33
+STU094,ME201,Engineering Thermodynamics,55,40,72.73
+STU094,ME202,Fluid Mechanics,45,33,73.33
+STU094,ME203,Manufacturing Processes,55,42,76.36
+STU094,ME204,Strength of Materials,55,38,69.09
+STU095,ME201,Engineering Thermodynamics,60,60,100.0
+STU095,ME202,Fluid Mechanics,50,46,92.0
+STU095,ME203,Manufacturing Processes,55,55,90.5
+STU095,ME204,Strength of Materials,45,45,100.0
+STU096,ME201,Engineering Thermodynamics,50,29,58.0
+STU096,ME202,Fluid Mechanics,45,29,64.44
+STU096,ME203,Manufacturing Processes,55,35,63.64
+STU096,ME204,Strength of Materials,50,30,60.0
+STU097,ME201,Engineering Thermodynamics,60,53,88.33
+STU097,ME202,Fluid Mechanics,50,38,76.0
+STU097,ME203,Manufacturing Processes,50,42,84.0
+STU097,ME204,Strength of Materials,60,46,76.67
+STU098,ME201,Engineering Thermodynamics,60,49,81.67
+STU098,ME202,Fluid Mechanics,45,34,75.56
+STU098,ME203,Manufacturing Processes,50,41,82.0
+STU098,ME204,Strength of Materials,50,35,70.0
+STU099,ME201,Engineering Thermodynamics,45,35,77.78
+STU099,ME202,Fluid Mechanics,60,53,88.33
+STU099,ME203,Manufacturing Processes,55,38,69.09
+STU099,ME204,Strength of Materials,45,32,71.11
+STU100,ME201,Engineering Thermodynamics,50,45,90.0
+STU100,ME202,Fluid Mechanics,45,38,84.44
+STU100,ME203,Manufacturing Processes,50,41,82.0
+STU100,ME204,Strength of Materials,50,41,82.0
+STU101,ME201,Engineering Thermodynamics,60,56,93.33
+STU101,ME202,Fluid Mechanics,45,43,95.56
+STU101,ME203,Manufacturing Processes,50,42,84.0
+STU101,ME204,Strength of Materials,60,54,90.0
+STU102,ME201,Engineering Thermodynamics,60,45,75.0
+STU102,ME202,Fluid Mechanics,45,34,75.56
+STU102,ME203,Manufacturing Processes,55,42,76.36
+STU102,ME204,Strength of Materials,50,34,68.0
+STU103,ME201,Engineering Thermodynamics,55,42,76.36
+STU103,ME202,Fluid Mechanics,45,48,106.67
+STU103,ME203,Manufacturing Processes,60,47,78.33
+STU103,ME204,Strength of Materials,55,51,92.73
+STU104,ME201,Engineering Thermodynamics,50,37,74.0
+STU104,ME202,Fluid Mechanics,60,47,78.33
+STU104,ME203,Manufacturing Processes,50,44,88.0
+STU104,ME204,Strength of Materials,45,37,82.22
+STU105,ME201,Engineering Thermodynamics,55,46,83.64
+STU105,ME202,Fluid Mechanics,45,39,86.67
+STU105,ME203,Manufacturing Processes,50,35,70.0
+STU105,ME204,Strength of Materials,60,54,90.0
+STU106,ME201,Engineering Thermodynamics,50,34,68.0
+STU106,ME202,Fluid Mechanics,45,25,55.56
+STU106,ME203,Manufacturing Processes,50,26,52.0
+STU106,ME204,Strength of Materials,55,30,54.55
+STU107,ME201,Engineering Thermodynamics,55,47,85.45
+STU107,ME202,Fluid Mechanics,45,35,77.78
+STU107,ME203,Manufacturing Processes,50,41,82.0
+STU107,ME204,Strength of Materials,55,46,83.64
+STU108,ME201,Engineering Thermodynamics,60,45,75.0
+STU108,ME202,Fluid Mechanics,55,35,63.64
+STU108,ME203,Manufacturing Processes,60,46,76.67
+STU108,ME204,Strength of Materials,45,33,73.33
+STU109,ME201,Engineering Thermodynamics,60,59,98.33
+STU109,ME202,Fluid Mechanics,60,49,81.67
+STU109,ME203,Manufacturing Processes,55,55,100.0
+STU109,ME204,Strength of Materials,50,46,92.0
+STU110,ME201,Engineering Thermodynamics,50,39,78.0
+STU110,ME202,Fluid Mechanics,50,42,84.0
+STU110,ME203,Manufacturing Processes,45,42,93.33
+STU110,ME204,Strength of Materials,50,40,80.0
+STU111,ME201,Engineering Thermodynamics,60,46,76.67
+STU111,ME202,Fluid Mechanics,50,38,76.0
+STU111,ME203,Manufacturing Processes,50,38,76.0
+STU111,ME204,Strength of Materials,45,36,80.0
+STU112,ME201,Engineering Thermodynamics,55,43,78.18
+STU112,ME202,Fluid Mechanics,60,35,58.33
+STU112,ME203,Manufacturing Processes,45,28,62.22
+STU112,ME204,Strength of Materials,50,34,68.0
+STU113,ME201,Engineering Thermodynamics,45,40,88.89
+STU113,ME202,Fluid Mechanics,45,37,82.22
+STU113,ME203,Manufacturing Processes,55,51,92.73
+STU113,ME204,Strength of Materials,60,54,90.0
+STU114,ME201,Engineering Thermodynamics,45,29,64.44
+STU114,ME202,Fluid Mechanics,45,36,80.0
+STU114,ME203,Manufacturing Processes,50,39,78.0
+STU114,ME204,Strength of Materials,55,39,70.91
+STU115,ME201,Engineering Thermodynamics,50,48,96.0
+STU115,ME202,Fluid Mechanics,55,54,98.18
+STU115,ME203,Manufacturing Processes,55,52,94.55
+STU115,ME204,Strength of Materials,45,42,93.33
+STU116,ME201,Engineering Thermodynamics,45,34,75.56
+STU116,ME202,Fluid Mechanics,55,35,63.64
+STU116,ME203,Manufacturing Processes,50,39,78.0
+STU116,ME204,Strength of Materials,50,39,78.0
+STU117,ME201,Engineering Thermodynamics,60,45,75.0
+STU117,ME202,Fluid Mechanics,55,40,72.73
+STU117,ME203,Manufacturing Processes,55,44,80.0
+STU117,ME204,Strength of Materials,45,31,68.89
+STU118,ME201,Engineering Thermodynamics,45,30,66.67
+STU118,ME202,Fluid Mechanics,55,44,80.0
+STU118,ME203,Manufacturing Processes,55,40,72.73
+STU118,ME204,Strength of Materials,50,35,70.0
+STU119,ME201,Engineering Thermodynamics,60,31,51.67
+STU119,ME202,Fluid Mechanics,60,31,51.67
+STU119,ME203,Manufacturing Processes,60,31,51.67
+STU119,ME204,Strength of Materials,60,31,51.67
+STU120,ME201,Engineering Thermodynamics,60,33,55.0
+STU120,ME202,Fluid Mechanics,60,33,55.0
+STU120,ME203,Manufacturing Processes,60,33,55.0
+STU120,ME204,Strength of Materials,60,33,55.0
+STU999,CS201,Data Structures & Algorithms,50,40,80.0
+STU002,CS202,Database Management Systems,60,55,91.67
+STU023,CS201,Data Structures & Algorithms,55,29,52.73
+STU048,IT203,Data Warehousing & BI,45,39,86.67
+STU086,EC201,Digital Electronics,45,45,100.0

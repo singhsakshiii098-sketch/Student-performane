@@ -1,0 +1,6 @@
+{
+  "name": "Student Performance & Attendance Analytics",
+  "description": "HCL Project 12 academic data analytics solution with synthetic student datasets, Python cleaning pipeline, Oracle SQL & PL/SQL scripts, Power BI DAX specifications, automated HCL validation tests, and an interactive companion dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

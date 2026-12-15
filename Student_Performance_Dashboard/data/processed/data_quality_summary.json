@@ -1,0 +1,208 @@
+{
+  "generated_at": "2026-12-15 10:50:14",
+  "data_origin": "SYNTHETIC_DEMONSTRATION_DATA",
+  "raw_marks_records": 489,
+  "raw_attendance_records": 485,
+  "total_raw_records": 974,
+  "cleaned_records": 477,
+  "unique_students": 120,
+  "unique_subjects": 16,
+  "marks_duplicates_removed": 6,
+  "attendance_duplicates_removed": 4,
+  "total_duplicates_removed": 10,
+  "absent_records_preserved": 10,
+  "incomplete_non_absent_records": 5,
+  "invalid_marks_excluded": 3,
+  "invalid_student_id_excluded": 1,
+  "invalid_subject_id_excluded": 2,
+  "invalid_department_excluded": 0,
+  "orphan_attendance_excluded": 1,
+  "invalid_attendance_flagged": 4,
+  "corrected_attendance_percentages": 4,
+  "total_excluded_records": 17,
+  "excluded_records": [
+    {
+      "Source": "student_marks.csv",
+      "Student_ID": "STU001",
+      "Subject_ID": "CS201",
+      "Reason": "Duplicate student-subject-exam key (2025-11-10)"
+    },
+    {
+      "Source": "student_marks.csv",
+      "Student_ID": "STU011",
+      "Subject_ID": "CS203",
+      "Reason": "Duplicate student-subject-exam key (2025-11-15)"
+    },
+    {
+      "Source": "student_marks.csv",
+      "Student_ID": "STU032",
+      "Subject_ID": "IT202",
+      "Reason": "Duplicate student-subject-exam key (2025-11-12)"
+    },
+    {
+      "Source": "student_marks.csv",
+      "Student_ID": "STU053",
+      "Subject_ID": "IT203",
+      "Reason": "Duplicate student-subject-exam key (2025-11-15)"
+    },
+    {
+      "Source": "student_marks.csv",
+      "Student_ID": "STU079",
+      "Subject_ID": "EC204",
+      "Reason": "Duplicate student-subject-exam key (2025-11-19)"
+    },
+    {
+      "Source": "student_marks.csv",
+      "Student_ID": "STU106",
+      "Subject_ID": "ME201",
+      "Reason": "Duplicate student-subject-exam key (2025-11-11)"
+    },
+    {
+      "Source": "student_attendance.csv",
+      "Student_ID": "STU002",
+      "Subject_ID": "CS202",
+      "Reason": "Duplicate student-subject attendance key"
+    },
+    {
+      "Source": "student_attendance.csv",
+      "Student_ID": "STU023",
+      "Subject_ID": "CS201",
+      "Reason": "Duplicate student-subject attendance key"
+    },
+    {
+      "Source": "student_attendance.csv",
+      "Student_ID": "STU048",
+      "Subject_ID": "IT203",
+      "Reason": "Duplicate student-subject attendance key"
+    },
+    {
+      "Source": "student_attendance.csv",
+      "Student_ID": "STU086",
+      "Subject_ID": "EC201",
+      "Reason": "Duplicate student-subject attendance key"
+    },
+    {
+      "Source": "student_marks.csv",
+      "Student_ID": "STU010",
+      "Subject_ID": "SUB999",
+      "Reason": "Invalid Subject_ID 'SUB999' not in master SUBJECT catalog"
+    },
+    {
+      "Source": "student_marks.csv",
+      "Student_ID": "STU040",
+      "Subject_ID": "XX101",
+      "Reason": "Invalid Subject_ID 'XX101' not in master SUBJECT catalog"
+    },
+    {
+      "Source": "student_marks.csv",
+      "Student_ID": "INVALID_ID",
+      "Subject_ID": "CS201",
+      "Reason": "Malformed Student_ID (does not match STU### pattern)"
+    },
+    {
+      "Source": "student_attendance.csv",
+      "Student_ID": "STU999",
+      "Subject_ID": "CS201",
+      "Reason": "Orphan Student_ID or invalid Subject_ID with no matching enrollment in marks"
+    },
+    {
+      "Source": "student_marks.csv",
+      "Student_ID": "STU022",
+      "Subject_ID": "CS203",
+      "Reason": "Out-of-bounds marks (Internal=35.0, External=57.0; valid 0-30 / 0-70)"
+    },
+    {
+      "Source": "student_marks.csv",
+      "Student_ID": "STU055",
+      "Subject_ID": "IT204",
+      "Reason": "Out-of-bounds marks (Internal=27.0, External=78.0; valid 0-30 / 0-70)"
+    },
+    {
+      "Source": "student_marks.csv",
+      "Student_ID": "STU083",
+      "Subject_ID": "EC203",
+      "Reason": "Out-of-bounds marks (Internal=17.0, External=-5.0; valid 0-30 / 0-70)"
+    }
+  ],
+  "audit_log": [
+    {
+      "Action": "Recalculated Attendance_Percentage",
+      "Student_ID": "STU008",
+      "Subject_ID": "CS201",
+      "Detail": "Corrected stale raw value 86.06% -> 95.56%"
+    },
+    {
+      "Action": "Attendance Division-by-Zero Guard",
+      "Student_ID": "STU027",
+      "Subject_ID": "CS202",
+      "Detail": "Total_Classes=0 prevented division-by-zero; Attendance_Percentage set to blank"
+    },
+    {
+      "Action": "Recalculated Attendance_Percentage",
+      "Student_ID": "STU036",
+      "Subject_ID": "IT202",
+      "Detail": "Corrected stale raw value 72.5% -> 82.0%"
+    },
+    {
+      "Action": "Attendance Out-of-Range Guard",
+      "Student_ID": "STU049",
+      "Subject_ID": "IT201",
+      "Detail": "Attended_Classes (55.0) exceeds Total_Classes (50.0); Attendance_Percentage set to blank"
+    },
+    {
+      "Action": "Recalculated Attendance_Percentage",
+      "Student_ID": "STU066",
+      "Subject_ID": "EC201",
+      "Detail": "Corrected stale raw value 70.5% -> 80.0%"
+    },
+    {
+      "Action": "Attendance Division-by-Zero Guard",
+      "Student_ID": "STU074",
+      "Subject_ID": "EC204",
+      "Detail": "Total_Classes=0 prevented division-by-zero; Attendance_Percentage set to blank"
+    },
+    {
+      "Action": "Recalculated Attendance_Percentage",
+      "Student_ID": "STU095",
+      "Subject_ID": "ME203",
+      "Detail": "Corrected stale raw value 90.5% -> 100.0%"
+    },
+    {
+      "Action": "Attendance Out-of-Range Guard",
+      "Student_ID": "STU103",
+      "Subject_ID": "ME202",
+      "Detail": "Attended_Classes (48.0) exceeds Total_Classes (45.0); Attendance_Percentage set to blank"
+    },
+    {
+      "Action": "Flagged Incomplete",
+      "Student_ID": "STU018",
+      "Subject_ID": "CS201",
+      "Detail": "Missing Internal or External mark on non-absent record; preserved as blank and classified Incomplete (INC)"
+    },
+    {
+      "Action": "Flagged Incomplete",
+      "Student_ID": "STU044",
+      "Subject_ID": "IT202",
+      "Detail": "Missing Internal or External mark on non-absent record; preserved as blank and classified Incomplete (INC)"
+    },
+    {
+      "Action": "Flagged Incomplete",
+      "Student_ID": "STU071",
+      "Subject_ID": "EC203",
+      "Detail": "Missing Internal or External mark on non-absent record; preserved as blank and classified Incomplete (INC)"
+    },
+    {
+      "Action": "Flagged Incomplete",
+      "Student_ID": "STU098",
+      "Subject_ID": "ME203",
+      "Detail": "Missing Internal or External mark on non-absent record; preserved as blank and classified Incomplete (INC)"
+    },
+    {
+      "Action": "Flagged Incomplete",
+      "Student_ID": "STU109",
+      "Subject_ID": "ME204",
+      "Detail": "Missing Internal or External mark on non-absent record; preserved as blank and classified Incomplete (INC)"
+    }
+  ],
+  "validation_status": "PASSED"
+}
